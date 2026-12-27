@@ -11,6 +11,7 @@ Static-first **Python stdlib + vanilla HTML/CSS/JS** with no Node.js / npm build
   1. **RefFungiGenomes** (`data/ref_genomes.json`): Curated gold-standard representative fungal species spanning major phyla (*Ascomycota*, *Basidiomycota*, *Mucoromycota*, *Zoopagomycota*, *Chytridiomycota*, *Blastocladiomycota*, *Microsporidia*, *Cryptomycota*).
   2. **FungiGenomeIndex** (`data/literature.json`): Peer-reviewed landmark fungal genome and pangenome publications with Crossref-verified DOIs, linked assembly accessions, updates, and errata notes.
 - **Selective Tier 2 bridges**: Placeholder outgoing links to **OpenEffectors** and **OpenPlantNLR** are attached only to plant-pathogenic fungi (not forced onto yeasts, saprotrophs, or animal pathogens).
+- **NCBI RefSeq Genes & Proteins** (`Genes` & `Proteins` tabs): **22 curated RefSeq (`GCF_`) assemblies** covering **9/9 RefSeq fungal phyla** (all 19 RefSeq-backed `RefFungiGenomes` plus *Linderina pennispora* `GCF_002104995.1`, *Gamsiella multidivaricata* `GCF_025024155.1`, and *Calcarisporiella thermophila* `GCF_041956535.1`) — **264,887 genes** (`124,022` GO-annotated, `518,919` assignments) and **256,770 proteins** (`64,206` named, `85` effector-annotated), shipped as compressed shards under `site/data/refseq/` (`90.7 MiB`: genes `9.1 MiB`, proteins `17.1 MiB`, `.faa.gz` `64.5 MiB`). Scoped from **728** total NCBI RefSeq fungal assemblies to stay well under GitHub Pages' 1 GB static limit. Protein SHA-256 checksums are lowercase hex of uppercase amino acid sequences with whitespace and trailing `*` removed.
 
 ## Scaling Architecture
 
@@ -35,13 +36,17 @@ Do **not** download all ~27,273 fungal FASTAs in v0.1:
 # 1. Refresh metadata & clade rollup (requires data/raw/ncbi_fungi_all.jsonl + taxdump)
 python3 scripts/fetch_ncbi_fungi_metadata.py
 
-# 2. Sync manifest counts and compile sharded static site
-python3 scripts/update_manifest.py && python3 scripts/build_site.py
+# 2. Download & build the 22 curated RefSeq fungal gene/protein/FASTA shards (requires internet for step 2a; raw downloads are gitignored)
+python3 scripts/download_refseq.py --workers 4
+python3 scripts/build_refseq_data.py
 
-# 3. Validate against OpenLifeAtlas Draft 2020-12 manifest schema
+# 3. Sync manifest counts and compile sharded static site
+python3 scripts/update_manifest.py && python3 scripts/build_site.py && python3 scripts/update_manifest.py --check
+
+# 4. Validate against OpenLifeAtlas Draft 2020-12 manifest schema
 uv run /Users/kamouns/Desktop/Antigravissimo/OpenLifeAtlas/scripts/validate.py manifest.json site/manifest.json
 
-# 4. Preview locally
+# 5. Preview locally
 python3 -m http.server 8766 -d site
 ```
 

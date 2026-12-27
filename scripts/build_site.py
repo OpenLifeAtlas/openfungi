@@ -309,6 +309,18 @@ def main() -> int:
     summary_doc = load_json(DATA_DIR / "genomes_summary.json") if (DATA_DIR / "genomes_summary.json").exists() else {}
     qc1_map = load_qc_tsv(DATA_DIR / "assembly_qc_stage1.tsv")
     qc2_map = load_qc_tsv(DATA_DIR / "assembly_qc_stage2.tsv")
+    refseq_path = DATA_DIR / "refseq_catalog.json"
+    refseq_catalog = load_json(refseq_path) if refseq_path.exists() else None
+    refseq_by_match: dict[str, dict[str, Any]] = {}
+    if refseq_catalog:
+        for rs_asm in refseq_catalog.get("assemblies", []):
+            for key in (
+                rs_asm.get("matched_genomes_tsv_accession"),
+                rs_asm.get("paired_genbank_accession"),
+                rs_asm.get("refseq_accession"),
+            ):
+                if key:
+                    refseq_by_match[key] = rs_asm
 
     by_acc = {r["assembly_accession"]: r for r in rows}
     core_accs = {r["insdc_accession"] for r in ref_genomes}
@@ -352,6 +364,16 @@ def main() -> int:
             item["size_bp"] = q1["total_bp"]
         if q1 and q1.get("n50"):
             item["n50"] = q1["n50"]
+        rs_match = refseq_by_match.get(ref["insdc_accession"]) or refseq_by_match.get(item.get("paired_accession") or "")
+        if rs_match:
+            item["refseq"] = {
+                "accession": rs_match["refseq_accession"],
+                "gene_count": rs_match["gene_count"],
+                "protein_count": rs_match["protein_count"],
+                "genes_with_go": rs_match["genes_with_go"],
+                "named_protein_count": rs_match["named_protein_count"],
+                "effector_annotated_count": rs_match["effector_annotated_count"],
+            }
         ref_enriched.append(item)
 
     # Compute 1 best representative per species for instant initial browsing (~7,600 rows)
@@ -449,6 +471,7 @@ def main() -> int:
         "species_reps": species_reps,
         "literature": literature_sorted,
         "clades": clades_doc,
+        "refseq": refseq_catalog or {"totals": {"assemblies": 0}, "assemblies": []},
         "catalog_download": "data/openfungi_catalog.tsv.gz",
     }
 
@@ -475,13 +498,16 @@ def main() -> int:
 
     total_shard_kb = sum(s["bytes"] for s in shard_manifest) / 1024
     max_shard_kb = max((s["bytes"] for s in shard_manifest), default=0) / 1024
+    rt = (refseq_catalog or {}).get("totals", {})
     print(
         f"Built site/data/portal_index.json ({index_path.stat().st_size/1024:.1f} KiB), "
         f"portal_bundle.js ({bundle_path.stat().st_size/1024:.1f} KiB), "
         f"openfungi_catalog.tsv.gz ({catalog_dst.stat().st_size/1024:.1f} KiB), "
         f"{len(shard_manifest)} shards (total {total_shard_kb:.1f} KiB, max {max_shard_kb:.1f} KiB), "
         f"and copied site/manifest.json "
-        f"[{len(ref_enriched)} ref, {len(species_reps):,} species reps, {len(rows):,} total assemblies, {len(literature_sorted)} lit]."
+        f"[{len(ref_enriched)} ref, {len(species_reps):,} species reps, {len(rows):,} total assemblies, "
+        f"{rt.get('assemblies', 0)} RefSeq ({rt.get('genes', 0):,} genes, {rt.get('proteins', 0):,} proteins), "
+        f"{len(literature_sorted)} lit]."
     )
     return 0
 

@@ -1,0 +1,2405 @@
+{
+  "schema_version": "1.0.0",
+  "source": "NCBI RefSeq FTP (taxon 4751, Fungi — 22 curated assemblies covering 9/9 RefSeq phyla)",
+  "total_ncbi_refseq_assemblies": 728,
+  "generated_at": "2026-12-27T15:55:19Z",
+  "checksum_spec": "SHA-256 hex (lowercase) of uppercase amino acid sequence with whitespace and trailing '*' removed.",
+  "totals": {
+    "assemblies": 22,
+    "total_ncbi_refseq_assemblies": 728,
+    "species": 22,
+    "genera": 20,
+    "phyla": 9,
+    "orders": 18,
+    "ref_core_matches": 19,
+    "genes": 264887,
+    "protein_coding_genes": 250583,
+    "proteins": 256770,
+    "isoforms_extra": 6187,
+    "named_proteins": 64206,
+    "hypothetical_proteins": 192564,
+    "effector_annotated_proteins": 85,
+    "genes_with_go": 124022,
+    "proteins_with_go": 127970,
+    "go_term_assignments": 518919,
+    "biotypes": {
+      "protein_coding": 250583,
+      "lncRNA": 7165,
+      "tRNA": 4497,
+      "ncRNA": 1448,
+      "rRNA": 499,
+      "tRNA_pseudogene": 259,
+      "snoRNA": 246,
+      "pseudogene": 137,
+      "snRNA": 28,
+      "misc_RNA": 12,
+      "antisense_RNA": 7,
+      "RNase_P_RNA": 2,
+      "RNase_MRP_RNA": 1,
+      "SRP_RNA": 1,
+      "telomerase_RNA": 1,
+      "transcribed_pseudogene": 1
+    },
+    "genes_shards_bytes": 9534241,
+    "proteins_shards_bytes": 17904311,
+    "protein_faa_bytes": 67671508
+  },
+  "assemblies": [
+    {
+      "refseq_accession": "GCF_000002655.1",
+      "paired_genbank_accession": "GCA_000002655.1",
+      "matched_genomes_tsv_accession": "GCA_000002655.1",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Aspergillus fumigatus",
+      "genus": "Aspergillus",
+      "phylum": "Ascomycota",
+      "class_name": "Eurotiomycetes",
+      "order": "Eurotiales",
+      "family": "Aspergillaceae",
+      "strain": "Af293",
+      "organism_name": "Aspergillus fumigatus Af293",
+      "tax_id": 330879,
+      "assembly_name": "ASM265v1",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2005-06-10",
+      "bioproject": "PRJNA131",
+      "total_bp": 29384958,
+      "scaffold_n50": 3948441,
+      "annotation_name": "GCF_000002655.1-RS_2026_10",
+      "annotation_provider": "VEuPathDB_FungiDB-68",
+      "annotation_release_date": "2026-10-19",
+      "annotation_report_url": null,
+      "gene_count": 10086,
+      "biotypes": {
+        "protein_coding": 9823,
+        "tRNA": 178,
+        "rRNA": 34,
+        "snoRNA": 29,
+        "ncRNA": 12,
+        "snRNA": 9,
+        "transcribed_pseudogene": 1
+      },
+      "protein_count": 9823,
+      "protein_coding_genes": 9823,
+      "isoform_count": 0,
+      "named_protein_count": 7182,
+      "hypothetical_protein_count": 2641,
+      "effector_annotated_count": 19,
+      "genes_with_go": 6799,
+      "proteins_with_go": 6799,
+      "go_term_assignments": 28214,
+      "total_aa": 4860996,
+      "mean_protein_aa": 494.9,
+      "example_protein": {
+        "protein_acc": "XP_001481464.2",
+        "product": "LysM peptidoglycan-binding domain-containing protein",
+        "length_aa": 609,
+        "sha256": "93e0a387ce87a670dc94c1cccc847b539135992aead415dd0974278d5655fed2"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000002655.1.json.gz",
+        "genes_bytes": 451358,
+        "proteins_path": "./data/refseq/proteins/GCF_000002655.1.json.gz",
+        "proteins_bytes": 771938,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000002655.1.faa.gz",
+        "protein_faa_bytes": 3143122
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/655/GCF_000002655.1_ASM265v1",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000002655.1_ASM265v1_assembly_report.txt",
+          "bytes": 1739,
+          "md5": "b4d9c74587b18fa45a9112cadc06424a",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/655/GCF_000002655.1_ASM265v1/GCF_000002655.1_ASM265v1_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_000002655.1_ASM265v1_feature_count.txt",
+          "bytes": 692,
+          "md5": "6120b70885b981b5960c8cfe5f0b33f4",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/655/GCF_000002655.1_ASM265v1/GCF_000002655.1_ASM265v1_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000002655.1_ASM265v1_feature_table.txt.gz",
+          "bytes": 702644,
+          "md5": "617d0ebfded0f25d451da9de561ad6d0",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/655/GCF_000002655.1_ASM265v1/GCF_000002655.1_ASM265v1_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000002655.1_ASM265v1_genomic.gff.gz",
+          "bytes": 1984609,
+          "md5": "957adf8f1b46800fbbdc973b1f5161c0",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/655/GCF_000002655.1_ASM265v1/GCF_000002655.1_ASM265v1_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000002655.1_ASM265v1_protein.faa.gz",
+          "bytes": 3143122,
+          "md5": "65dba51d37c66e273310fd3aa342fac8",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/655/GCF_000002655.1_ASM265v1/GCF_000002655.1_ASM265v1_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000002655.1_ASM265v1_cds_from_genomic.fna.gz",
+          "bytes": 5221732,
+          "md5": "a2892a63586798b8ec843b7d22217ac3",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/655/GCF_000002655.1_ASM265v1/GCF_000002655.1_ASM265v1_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000002655.1_ASM265v1_rna.fna.gz",
+          "bytes": 5917249,
+          "md5": "b5018c8d2a1b15a8648e5891b30cd4e4",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/655/GCF_000002655.1_ASM265v1/GCF_000002655.1_ASM265v1_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000002655.1_ASM265v1_gene_ontology.gaf.gz",
+          "bytes": 259609,
+          "md5": "f4faef0367d2b7689537d3afd0fb9630",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/655/GCF_000002655.1_ASM265v1/GCF_000002655.1_ASM265v1_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000011425.1",
+      "paired_genbank_accession": "GCA_000011425.1",
+      "matched_genomes_tsv_accession": "GCA_000011425.1",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Aspergillus nidulans",
+      "genus": "Aspergillus",
+      "phylum": "Ascomycota",
+      "class_name": "Eurotiomycetes",
+      "order": "Eurotiales",
+      "family": "Aspergillaceae",
+      "strain": "FGSC A4",
+      "organism_name": "Aspergillus nidulans FGSC A4",
+      "tax_id": 227321,
+      "assembly_name": "ASM1142v1",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2009-09-24",
+      "bioproject": "PRJEA40559",
+      "total_bp": 29828291,
+      "scaffold_n50": 3704807,
+      "annotation_name": "Annotation submitted by Eurofungbase (Eurofung)",
+      "annotation_provider": "Eurofungbase (Eurofung)",
+      "annotation_release_date": "2025-09-15",
+      "annotation_report_url": null,
+      "gene_count": 10516,
+      "biotypes": {
+        "protein_coding": 10453,
+        "pseudogene": 63
+      },
+      "protein_count": 10453,
+      "protein_coding_genes": 10453,
+      "isoform_count": 0,
+      "named_protein_count": 6733,
+      "hypothetical_protein_count": 3720,
+      "effector_annotated_count": 17,
+      "genes_with_go": 0,
+      "proteins_with_go": 0,
+      "go_term_assignments": 0,
+      "total_aa": 5076747,
+      "mean_protein_aa": 485.7,
+      "example_protein": {
+        "protein_acc": "XP_050467570.1",
+        "product": "T6SS phospholipase effector Tle1-like catalytic domain-containing protein",
+        "length_aa": 632,
+        "sha256": "fc3328564e4f8f9cbe695abd0aeb2a1d1b9c3b72e18c3b4e96a2729f3753cea7"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000011425.1.json.gz",
+        "genes_bytes": 370194,
+        "proteins_path": "./data/refseq/proteins/GCF_000011425.1.json.gz",
+        "proteins_bytes": 711975,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000011425.1.faa.gz",
+        "protein_faa_bytes": 3274304
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/425/GCF_000011425.1_ASM1142v1",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000011425.1_ASM1142v1_assembly_report.txt",
+          "bytes": 1832,
+          "md5": "ab41e4a5ca8f96f6adf9c48b2872297b",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/425/GCF_000011425.1_ASM1142v1/GCF_000011425.1_ASM1142v1_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_000011425.1_ASM1142v1_feature_count.txt",
+          "bytes": 467,
+          "md5": "c6b2aaa2edf68b6bd21316792923e29f",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/425/GCF_000011425.1_ASM1142v1/GCF_000011425.1_ASM1142v1_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000011425.1_ASM1142v1_feature_table.txt.gz",
+          "bytes": 691957,
+          "md5": "a36d94a51ad3df017a49a2c4bcc77fbb",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/425/GCF_000011425.1_ASM1142v1/GCF_000011425.1_ASM1142v1_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000011425.1_ASM1142v1_genomic.gff.gz",
+          "bytes": 2248573,
+          "md5": "c5691dd379413a1ed20e23f21ff47b1e",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/425/GCF_000011425.1_ASM1142v1/GCF_000011425.1_ASM1142v1_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000011425.1_ASM1142v1_protein.faa.gz",
+          "bytes": 3274304,
+          "md5": "38cc6c10d7b7ae46105471c62c326a57",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/425/GCF_000011425.1_ASM1142v1/GCF_000011425.1_ASM1142v1_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000011425.1_ASM1142v1_cds_from_genomic.fna.gz",
+          "bytes": 5818359,
+          "md5": "427a589741fab79f05c26d2b279b96ab",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/425/GCF_000011425.1_ASM1142v1/GCF_000011425.1_ASM1142v1_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000011425.1_ASM1142v1_rna.fna.gz",
+          "bytes": 5211726,
+          "md5": "3d6d038d3de70e9000309302134b729b",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/425/GCF_000011425.1_ASM1142v1/GCF_000011425.1_ASM1142v1_rna.fna.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000143535.2",
+      "paired_genbank_accession": "GCA_000143535.4",
+      "matched_genomes_tsv_accession": "GCA_000143535.4",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Botrytis cinerea",
+      "genus": "Botrytis",
+      "phylum": "Ascomycota",
+      "class_name": "Leotiomycetes",
+      "order": "Helotiales",
+      "family": "Sclerotiniaceae",
+      "strain": "B05.10",
+      "organism_name": "Botrytis cinerea B05.10",
+      "tax_id": 332648,
+      "assembly_name": "ASM14353v4",
+      "assembly_level": "Complete Genome",
+      "refseq_category": "reference genome",
+      "release_date": "2015-02-05",
+      "bioproject": "PRJNA15632",
+      "total_bp": 42630066,
+      "scaffold_n50": 2617329,
+      "annotation_name": "Annotation submitted by Syngenta Biotechnology, Inc.",
+      "annotation_provider": "Syngenta Biotechnology, Inc.",
+      "annotation_release_date": "2018-04-17",
+      "annotation_report_url": null,
+      "gene_count": 11698,
+      "biotypes": {
+        "protein_coding": 11698
+      },
+      "protein_count": 13703,
+      "protein_coding_genes": 11698,
+      "isoform_count": 2005,
+      "named_protein_count": 3018,
+      "hypothetical_protein_count": 10685,
+      "effector_annotated_count": 0,
+      "genes_with_go": 7138,
+      "proteins_with_go": 8345,
+      "go_term_assignments": 28853,
+      "total_aa": 6765164,
+      "mean_protein_aa": 493.7,
+      "example_protein": {
+        "protein_acc": "XP_001545066.1",
+        "product": "Bclsm7",
+        "length_aa": 140,
+        "sha256": "a338a1aff18f764644e39c0e4dd04d594447429a267249b7d7bbffa8f375c1a7"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000143535.2.json.gz",
+        "genes_bytes": 419949,
+        "proteins_path": "./data/refseq/proteins/GCF_000143535.2.json.gz",
+        "proteins_bytes": 902085,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000143535.2.faa.gz",
+        "protein_faa_bytes": 3824071
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/535/GCF_000143535.2_ASM14353v4",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000143535.2_ASM14353v4_assembly_report.txt",
+          "bytes": 2840,
+          "md5": "c880637d9d1a1d8f1a5cbfdc0e1e78cc",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/535/GCF_000143535.2_ASM14353v4/GCF_000143535.2_ASM14353v4_assembly_report.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000143535.2_ASM14353v4_feature_table.txt.gz",
+          "bytes": 800485,
+          "md5": "b4c3e438621a4b5faf925ce94427ec9e",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/535/GCF_000143535.2_ASM14353v4/GCF_000143535.2_ASM14353v4_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000143535.2_ASM14353v4_genomic.gff.gz",
+          "bytes": 1998996,
+          "md5": "d5921c15efbb0b550c12efc1282e5d35",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/535/GCF_000143535.2_ASM14353v4/GCF_000143535.2_ASM14353v4_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000143535.2_ASM14353v4_protein.faa.gz",
+          "bytes": 3824071,
+          "md5": "f1e99ba54b304b401a32be46da24a336",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/535/GCF_000143535.2_ASM14353v4/GCF_000143535.2_ASM14353v4_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000143535.2_ASM14353v4_cds_from_genomic.fna.gz",
+          "bytes": 6216099,
+          "md5": "82bde6eb8c520605a341ff49401eabb7",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/535/GCF_000143535.2_ASM14353v4/GCF_000143535.2_ASM14353v4_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000143535.2_ASM14353v4_rna.fna.gz",
+          "bytes": 8132463,
+          "md5": "3131191adf7df3ebe792ad64ec1f98dd",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/535/GCF_000143535.2_ASM14353v4/GCF_000143535.2_ASM14353v4_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000143535.2_ASM14353v4_gene_ontology.gaf.gz",
+          "bytes": 288015,
+          "md5": "039757efb28aff0145667304b8649a64",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/535/GCF_000143535.2_ASM14353v4/GCF_000143535.2_ASM14353v4_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000182965.3",
+      "paired_genbank_accession": "GCA_000182965.3",
+      "matched_genomes_tsv_accession": "GCA_000182965.3",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Candida albicans",
+      "genus": "Candida",
+      "phylum": "Ascomycota",
+      "class_name": "Pichiomycetes",
+      "order": "Serinales",
+      "family": "Debaryomycetaceae",
+      "strain": "SC5314",
+      "organism_name": "Candida albicans SC5314",
+      "tax_id": 237561,
+      "assembly_name": "ASM18296v3",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2016-10-12",
+      "bioproject": "PRJNA10701",
+      "total_bp": 14282666,
+      "scaffold_n50": 2231883,
+      "annotation_name": "CGD A22-s07-m01-r01",
+      "annotation_provider": "CGD",
+      "annotation_release_date": "2025-12-05",
+      "annotation_report_url": null,
+      "gene_count": 6263,
+      "biotypes": {
+        "protein_coding": 6030,
+        "tRNA": 126,
+        "snoRNA": 75,
+        "pseudogene": 18,
+        "snRNA": 5,
+        "rRNA": 4,
+        "ncRNA": 3,
+        "misc_RNA": 2
+      },
+      "protein_count": 6030,
+      "protein_coding_genes": 6030,
+      "isoform_count": 0,
+      "named_protein_count": 3726,
+      "hypothetical_protein_count": 2304,
+      "effector_annotated_count": 0,
+      "genes_with_go": 4669,
+      "proteins_with_go": 4669,
+      "go_term_assignments": 21673,
+      "total_aa": 2979179,
+      "mean_protein_aa": 494.1,
+      "example_protein": {
+        "protein_acc": "XP_019330598.1",
+        "product": "diphosphomevalonate decarboxylase",
+        "length_aa": 362,
+        "sha256": "9f21cf405953395b7210c52b9c786dff07d833bd775a02bab7511bdcaa3926e9"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000182965.3.json.gz",
+        "genes_bytes": 279143,
+        "proteins_path": "./data/refseq/proteins/GCF_000182965.3.json.gz",
+        "proteins_bytes": 468076,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000182965.3.faa.gz",
+        "protein_faa_bytes": 1884545
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/965/GCF_000182965.3_ASM18296v3",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000182965.3_ASM18296v3_assembly_report.txt",
+          "bytes": 1814,
+          "md5": "1f5c2358c32f8496ecc854232ab8e9ef",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/965/GCF_000182965.3_ASM18296v3/GCF_000182965.3_ASM18296v3_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_000182965.3_ASM18296v3_feature_count.txt",
+          "bytes": 1160,
+          "md5": "0ee2a184b2bfd42b7f1865e284708110",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/965/GCF_000182965.3_ASM18296v3/GCF_000182965.3_ASM18296v3_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000182965.3_ASM18296v3_feature_table.txt.gz",
+          "bytes": 359680,
+          "md5": "a85c50dc9ac2c54401085ee5ccbec842",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/965/GCF_000182965.3_ASM18296v3/GCF_000182965.3_ASM18296v3_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000182965.3_ASM18296v3_genomic.gff.gz",
+          "bytes": 1261644,
+          "md5": "f63c8b0e8be5f7284884168be79e68ec",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/965/GCF_000182965.3_ASM18296v3/GCF_000182965.3_ASM18296v3_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000182965.3_ASM18296v3_protein.faa.gz",
+          "bytes": 1884545,
+          "md5": "56a4f4b3bce970cce680b03949c495e8",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/965/GCF_000182965.3_ASM18296v3/GCF_000182965.3_ASM18296v3_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000182965.3_ASM18296v3_cds_from_genomic.fna.gz",
+          "bytes": 2992734,
+          "md5": "42e8517e9311f720f9a9777a533a0d8b",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/965/GCF_000182965.3_ASM18296v3/GCF_000182965.3_ASM18296v3_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000182965.3_ASM18296v3_rna.fna.gz",
+          "bytes": 2767932,
+          "md5": "0941585c38580240bda3175a98637872",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/965/GCF_000182965.3_ASM18296v3/GCF_000182965.3_ASM18296v3_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000182965.3_ASM18296v3_gene_ontology.gaf.gz",
+          "bytes": 214606,
+          "md5": "5a492c4b09df8bc820e978e30c1db5a9",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/965/GCF_000182965.3_ASM18296v3/GCF_000182965.3_ASM18296v3_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000240135.3",
+      "paired_genbank_accession": "GCA_000240135.3",
+      "matched_genomes_tsv_accession": "GCA_000240135.3",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Fusarium graminearum",
+      "genus": "Fusarium",
+      "phylum": "Ascomycota",
+      "class_name": "Sordariomycetes",
+      "order": "Hypocreales",
+      "family": "Nectriaceae",
+      "strain": "PH-1; NRRL 31084",
+      "organism_name": "Fusarium graminearum PH-1",
+      "tax_id": 229533,
+      "assembly_name": "ASM24013v3",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2008-11-21",
+      "bioproject": "PRJNA13839",
+      "total_bp": 36458046,
+      "scaffold_n50": 5350016,
+      "annotation_name": "Annotation submitted by International Gibberella zeae Genomics Consortium",
+      "annotation_provider": "International Gibberella zeae Genomics Consortium",
+      "annotation_release_date": "2024-01-02",
+      "annotation_report_url": null,
+      "gene_count": 13725,
+      "biotypes": {
+        "protein_coding": 13312,
+        "tRNA": 314,
+        "rRNA": 88,
+        "tRNA_pseudogene": 8,
+        "pseudogene": 3
+      },
+      "protein_count": 13312,
+      "protein_coding_genes": 13312,
+      "isoform_count": 0,
+      "named_protein_count": 1330,
+      "hypothetical_protein_count": 11982,
+      "effector_annotated_count": 0,
+      "genes_with_go": 7745,
+      "proteins_with_go": 7745,
+      "go_term_assignments": 30561,
+      "total_aa": 5934831,
+      "mean_protein_aa": 445.8,
+      "example_protein": {
+        "protein_acc": "XP_011315569.1",
+        "product": "cytochrome P450 55A2",
+        "length_aa": 385,
+        "sha256": "7a56f4b2f820a6531df9728141c3439d76a1533506188f371ed7be4f007fbe69"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000240135.3.json.gz",
+        "genes_bytes": 473854,
+        "proteins_path": "./data/refseq/proteins/GCF_000240135.3.json.gz",
+        "proteins_bytes": 918500,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000240135.3.faa.gz",
+        "protein_faa_bytes": 3755046
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/135/GCF_000240135.3_ASM24013v3",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000240135.3_ASM24013v3_assembly_report.txt",
+          "bytes": 3117,
+          "md5": "37914d69f6f0a8d5110dcbabc87e3910",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/135/GCF_000240135.3_ASM24013v3/GCF_000240135.3_ASM24013v3_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_000240135.3_ASM24013v3_feature_count.txt",
+          "bytes": 719,
+          "md5": "2176fd00f4918b6da60adb8eea507131",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/135/GCF_000240135.3_ASM24013v3/GCF_000240135.3_ASM24013v3_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000240135.3_ASM24013v3_feature_table.txt.gz",
+          "bytes": 730874,
+          "md5": "b75a770bfaef45ec21b8e320e8b425a3",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/135/GCF_000240135.3_ASM24013v3/GCF_000240135.3_ASM24013v3_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000240135.3_ASM24013v3_genomic.gff.gz",
+          "bytes": 2101376,
+          "md5": "12c855528bb8466e8956cb62e96a3c04",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/135/GCF_000240135.3_ASM24013v3/GCF_000240135.3_ASM24013v3_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000240135.3_ASM24013v3_protein.faa.gz",
+          "bytes": 3755046,
+          "md5": "1dd55910020a86224fc93dc20fdd3660",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/135/GCF_000240135.3_ASM24013v3/GCF_000240135.3_ASM24013v3_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000240135.3_ASM24013v3_cds_from_genomic.fna.gz",
+          "bytes": 6201964,
+          "md5": "f31eb654ecbc994d49867347f1bf75e8",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/135/GCF_000240135.3_ASM24013v3/GCF_000240135.3_ASM24013v3_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000240135.3_ASM24013v3_rna.fna.gz",
+          "bytes": 5925082,
+          "md5": "c472408100cd2a45e07c040d053d32e4",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/135/GCF_000240135.3_ASM24013v3/GCF_000240135.3_ASM24013v3_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000240135.3_ASM24013v3_gene_ontology.gaf.gz",
+          "bytes": 291119,
+          "md5": "4dee409ce88a5235676eac75975a4b23",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/135/GCF_000240135.3_ASM24013v3/GCF_000240135.3_ASM24013v3_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000182925.2",
+      "paired_genbank_accession": "GCA_000182925.2",
+      "matched_genomes_tsv_accession": "GCA_000182925.2",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Neurospora crassa",
+      "genus": "Neurospora",
+      "phylum": "Ascomycota",
+      "class_name": "Sordariomycetes",
+      "order": "Sordariales",
+      "family": "Sordariaceae",
+      "strain": "OR74A",
+      "organism_name": "Neurospora crassa OR74A",
+      "tax_id": 367110,
+      "assembly_name": "NC12",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2013-10-25",
+      "bioproject": "PRJNA13841",
+      "total_bp": 41037538,
+      "scaffold_n50": 6000761,
+      "annotation_name": "Annotation submitted by Broad Institute",
+      "annotation_provider": "Broad Institute",
+      "annotation_release_date": "2023-04-03",
+      "annotation_report_url": null,
+      "gene_count": 10590,
+      "biotypes": {
+        "protein_coding": 9757,
+        "tRNA": 427,
+        "rRNA": 212,
+        "ncRNA": 176,
+        "tRNA_pseudogene": 16,
+        "pseudogene": 2
+      },
+      "protein_count": 10812,
+      "protein_coding_genes": 9757,
+      "isoform_count": 1055,
+      "named_protein_count": 5341,
+      "hypothetical_protein_count": 5471,
+      "effector_annotated_count": 8,
+      "genes_with_go": 5906,
+      "proteins_with_go": 6698,
+      "go_term_assignments": 25077,
+      "total_aa": 5632514,
+      "mean_protein_aa": 521.0,
+      "example_protein": {
+        "protein_acc": "XP_011394724.1",
+        "product": "glucose-repressible alcohol dehydrogenase transcriptional effector, variant",
+        "length_aa": 793,
+        "sha256": "6ae7d819fed8b96e8c636e92418ff2fd14555496cbf8f3f4339628b7ef234df4"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000182925.2.json.gz",
+        "genes_bytes": 435340,
+        "proteins_path": "./data/refseq/proteins/GCF_000182925.2.json.gz",
+        "proteins_bytes": 769120,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000182925.2.faa.gz",
+        "protein_faa_bytes": 3209613
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/925/GCF_000182925.2_NC12",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000182925.2_NC12_assembly_report.txt",
+          "bytes": 3292,
+          "md5": "a7127b97ca776770a2a278324053fe26",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/925/GCF_000182925.2_NC12/GCF_000182925.2_NC12_assembly_report.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000182925.2_NC12_feature_table.txt.gz",
+          "bytes": 727727,
+          "md5": "b7510cd55984ffa5728d5302167f7ee0",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/925/GCF_000182925.2_NC12/GCF_000182925.2_NC12_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000182925.2_NC12_genomic.gff.gz",
+          "bytes": 1778135,
+          "md5": "511c0c3c3875ca39bc9ba298e05d97eb",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/925/GCF_000182925.2_NC12/GCF_000182925.2_NC12_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000182925.2_NC12_protein.faa.gz",
+          "bytes": 3209613,
+          "md5": "fb740a3bfec4c5bbf7be31a94f6fb403",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/925/GCF_000182925.2_NC12/GCF_000182925.2_NC12_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000182925.2_NC12_cds_from_genomic.fna.gz",
+          "bytes": 5367615,
+          "md5": "e6aa97a7fb2d93be7c402b6f0d2ea96d",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/925/GCF_000182925.2_NC12/GCF_000182925.2_NC12_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000182925.2_NC12_rna.fna.gz",
+          "bytes": 7092951,
+          "md5": "845950430fec0f648237a7a052d5791d",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/925/GCF_000182925.2_NC12/GCF_000182925.2_NC12_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000182925.2_NC12_gene_ontology.gaf.gz",
+          "bytes": 261816,
+          "md5": "187964a29bf8b2f9bd75747f507ad33e",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/925/GCF_000182925.2_NC12/GCF_000182925.2_NC12_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000002495.2",
+      "paired_genbank_accession": "GCA_000002495.2",
+      "matched_genomes_tsv_accession": "GCA_000002495.2",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Pyricularia oryzae",
+      "genus": "Pyricularia",
+      "phylum": "Ascomycota",
+      "class_name": "Sordariomycetes",
+      "order": "Magnaporthales",
+      "family": "Pyriculariaceae",
+      "strain": "70-15",
+      "organism_name": "Pyricularia oryzae 70-15",
+      "tax_id": 242507,
+      "assembly_name": "MG8",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2011-10-14",
+      "bioproject": "PRJNA13840",
+      "total_bp": 40979121,
+      "scaffold_n50": 6606598,
+      "annotation_name": "Annotation submitted by International Rice Blast Genome Consortium",
+      "annotation_provider": "International Rice Blast Genome Consortium",
+      "annotation_release_date": "2019-11-29",
+      "annotation_report_url": null,
+      "gene_count": 13184,
+      "biotypes": {
+        "protein_coding": 12825,
+        "tRNA": 188,
+        "tRNA_pseudogene": 131,
+        "rRNA": 40
+      },
+      "protein_count": 12989,
+      "protein_coding_genes": 12825,
+      "isoform_count": 164,
+      "named_protein_count": 4473,
+      "hypothetical_protein_count": 8516,
+      "effector_annotated_count": 6,
+      "genes_with_go": 6850,
+      "proteins_with_go": 6944,
+      "go_term_assignments": 27832,
+      "total_aa": 5692858,
+      "mean_protein_aa": 438.3,
+      "example_protein": {
+        "protein_acc": "XP_003710203.1",
+        "product": "glucose-repressible alcohol dehydrogenase transcriptional effector",
+        "length_aa": 760,
+        "sha256": "03323b2b87f16f8da1533efa7b4025d12f391b1d497ff732066a3c6e7853ad3c"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000002495.2.json.gz",
+        "genes_bytes": 502158,
+        "proteins_path": "./data/refseq/proteins/GCF_000002495.2.json.gz",
+        "proteins_bytes": 930808,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000002495.2.faa.gz",
+        "protein_faa_bytes": 3590101
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/495/GCF_000002495.2_MG8",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000002495.2_MG8_assembly_report.txt",
+          "bytes": 6173,
+          "md5": "31eddf174322c2dc2f42a30ac0028067",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/495/GCF_000002495.2_MG8/GCF_000002495.2_MG8_assembly_report.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000002495.2_MG8_feature_table.txt.gz",
+          "bytes": 806306,
+          "md5": "b77b5ba25e9fe9fef580306604e258fe",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/495/GCF_000002495.2_MG8/GCF_000002495.2_MG8_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000002495.2_MG8_genomic.gff.gz",
+          "bytes": 2047145,
+          "md5": "02dbf456271767043097067e2289724d",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/495/GCF_000002495.2_MG8/GCF_000002495.2_MG8_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000002495.2_MG8_protein.faa.gz",
+          "bytes": 3590101,
+          "md5": "31f43fc5cfadf8c3506919e110c15470",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/495/GCF_000002495.2_MG8/GCF_000002495.2_MG8_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000002495.2_MG8_cds_from_genomic.fna.gz",
+          "bytes": 5941781,
+          "md5": "1f54b22397ab2f76b95c39bb8f285375",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/495/GCF_000002495.2_MG8/GCF_000002495.2_MG8_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000002495.2_MG8_rna.fna.gz",
+          "bytes": 7234262,
+          "md5": "2015c1c00b585f29dd7ba777ecf41d53",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/495/GCF_000002495.2_MG8/GCF_000002495.2_MG8_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000002495.2_MG8_gene_ontology.gaf.gz",
+          "bytes": 267648,
+          "md5": "a9b03ee60a89be9db65151fe8858a9a6",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/495/GCF_000002495.2_MG8/GCF_000002495.2_MG8_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000146045.2",
+      "paired_genbank_accession": "GCA_000146045.2",
+      "matched_genomes_tsv_accession": "GCA_000146045.2",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Saccharomyces cerevisiae",
+      "genus": "Saccharomyces",
+      "phylum": "Ascomycota",
+      "class_name": "Saccharomycetes",
+      "order": "Saccharomycetales",
+      "family": "Saccharomycetaceae",
+      "strain": "S288C",
+      "organism_name": "Saccharomyces cerevisiae S288C",
+      "tax_id": 559292,
+      "assembly_name": "R64",
+      "assembly_level": "Complete Genome",
+      "refseq_category": "reference genome",
+      "release_date": "2014-12-17",
+      "bioproject": "PRJNA43747",
+      "total_bp": 12071326,
+      "scaffold_n50": 924431,
+      "annotation_name": "SGD R64-5-1",
+      "annotation_provider": "SGD",
+      "annotation_release_date": "2026-07-10",
+      "annotation_report_url": null,
+      "gene_count": 6477,
+      "biotypes": {
+        "protein_coding": 6021,
+        "tRNA": 299,
+        "snoRNA": 76,
+        "ncRNA": 22,
+        "pseudogene": 18,
+        "rRNA": 14,
+        "misc_RNA": 10,
+        "antisense_RNA": 7,
+        "snRNA": 6,
+        "RNase_MRP_RNA": 1,
+        "RNase_P_RNA": 1,
+        "SRP_RNA": 1,
+        "telomerase_RNA": 1
+      },
+      "protein_count": 6021,
+      "protein_coding_genes": 6021,
+      "isoform_count": 0,
+      "named_protein_count": 5459,
+      "hypothetical_protein_count": 562,
+      "effector_annotated_count": 1,
+      "genes_with_go": 0,
+      "proteins_with_go": 0,
+      "go_term_assignments": 0,
+      "total_aa": 2933360,
+      "mean_protein_aa": 487.2,
+      "example_protein": {
+        "protein_acc": "NP_009797.1",
+        "product": "TORC1-signaling effector AAG1",
+        "length_aa": 731,
+        "sha256": "b7ec4977a418ced5ab4633a27dbcd0bf8dfb0b7f27070a96b92260dfa9a35232"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000146045.2.json.gz",
+        "genes_bytes": 246648,
+        "proteins_path": "./data/refseq/proteins/GCF_000146045.2.json.gz",
+        "proteins_bytes": 420918,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000146045.2.faa.gz",
+        "protein_faa_bytes": 1848181
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000146045.2_R64_assembly_report.txt",
+          "bytes": 2603,
+          "md5": "dc747ca264896255e63aa1f05d56dcee",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_000146045.2_R64_feature_count.txt",
+          "bytes": 3549,
+          "md5": "1d0bfdcb64a090f9a48bbfa4b6b5e9c0",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000146045.2_R64_feature_table.txt.gz",
+          "bytes": 390646,
+          "md5": "84f5bb46f13b05610061c5bd8c3970d8",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000146045.2_R64_genomic.gff.gz",
+          "bytes": 2203839,
+          "md5": "1fddbd976c4ce61e8a36a3908d46c25d",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000146045.2_R64_protein.faa.gz",
+          "bytes": 1848181,
+          "md5": "ead80d943dc55bc55731be41620fb641",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000146045.2_R64_cds_from_genomic.fna.gz",
+          "bytes": 3026445,
+          "md5": "cdd083d7b301e312804ea773f12953d4",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000146045.2_R64_rna.fna.gz",
+          "bytes": 2790900,
+          "md5": "b420da242f41afd059b571cd7b1121f1",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_rna.fna.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000002945.2",
+      "paired_genbank_accession": "GCA_000002945.3",
+      "matched_genomes_tsv_accession": "GCA_000002945.3",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Schizosaccharomyces pombe",
+      "genus": "Schizosaccharomyces",
+      "phylum": "Ascomycota",
+      "class_name": "Schizosaccharomycetes",
+      "order": "Schizosaccharomycetales",
+      "family": "Schizosaccharomycetaceae",
+      "strain": "972h-",
+      "organism_name": "Schizosaccharomyces pombe",
+      "tax_id": 4896,
+      "assembly_name": "ASM294v3",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2019-07-23",
+      "bioproject": "PRJNA13836",
+      "total_bp": 12571820,
+      "scaffold_n50": 4539804,
+      "annotation_name": "GCF_000002945.2-RS_2026_11",
+      "annotation_provider": "PomBase",
+      "annotation_release_date": "2026-11-13",
+      "annotation_report_url": null,
+      "gene_count": 12679,
+      "biotypes": {
+        "lncRNA": 7165,
+        "protein_coding": 5126,
+        "tRNA": 196,
+        "snoRNA": 66,
+        "rRNA": 49,
+        "ncRNA": 38,
+        "pseudogene": 32,
+        "snRNA": 6,
+        "RNase_P_RNA": 1
+      },
+      "protein_count": 5136,
+      "protein_coding_genes": 5126,
+      "isoform_count": 10,
+      "named_protein_count": 4767,
+      "hypothetical_protein_count": 369,
+      "effector_annotated_count": 1,
+      "genes_with_go": 0,
+      "proteins_with_go": 0,
+      "go_term_assignments": 0,
+      "total_aa": 2386040,
+      "mean_protein_aa": 464.6,
+      "example_protein": {
+        "protein_acc": "NP_596375.2",
+        "product": "NEDD8 protease Nep1",
+        "length_aa": 420,
+        "sha256": "cc41db230d41fc89b737eb2ec33610504a30001789dfed6902bf3b2a287d9ca2"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000002945.2.json.gz",
+        "genes_bytes": 417632,
+        "proteins_path": "./data/refseq/proteins/GCF_000002945.2.json.gz",
+        "proteins_bytes": 380031,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000002945.2.faa.gz",
+        "protein_faa_bytes": 1561991
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/945/GCF_000002945.2_ASM294v3",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000002945.2_ASM294v3_assembly_report.txt",
+          "bytes": 1496,
+          "md5": "a9e21041fb01b252af5100ac7efc33b3",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/945/GCF_000002945.2_ASM294v3/GCF_000002945.2_ASM294v3_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_000002945.2_ASM294v3_feature_count.txt",
+          "bytes": 2150,
+          "md5": "2e1b324ac5ad968e8373e6a457d33e71",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/945/GCF_000002945.2_ASM294v3/GCF_000002945.2_ASM294v3_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000002945.2_ASM294v3_feature_table.txt.gz",
+          "bytes": 660383,
+          "md5": "aa447de0ade86c97e5f8774f2f0f6a14",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/945/GCF_000002945.2_ASM294v3/GCF_000002945.2_ASM294v3_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000002945.2_ASM294v3_genomic.gff.gz",
+          "bytes": 1475243,
+          "md5": "917e54e5b4111da2edb1b7ac5b70b244",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/945/GCF_000002945.2_ASM294v3/GCF_000002945.2_ASM294v3_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000002945.2_ASM294v3_protein.faa.gz",
+          "bytes": 1561991,
+          "md5": "8c8e8aecddce4eb4e3a86187c978c57a",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/945/GCF_000002945.2_ASM294v3/GCF_000002945.2_ASM294v3_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000002945.2_ASM294v3_cds_from_genomic.fna.gz",
+          "bytes": 2620873,
+          "md5": "4f12034459c71b430f0c773ac5956e40",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/945/GCF_000002945.2_ASM294v3/GCF_000002945.2_ASM294v3_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000002945.2_ASM294v3_rna.fna.gz",
+          "bytes": 5160523,
+          "md5": "6b9f7e9028d230b9c3b2f9fca07e9a09",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/945/GCF_000002945.2_ASM294v3/GCF_000002945.2_ASM294v3_rna.fna.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000219625.1",
+      "paired_genbank_accession": "GCA_000219625.1",
+      "matched_genomes_tsv_accession": "GCA_000219625.1",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Zymoseptoria tritici",
+      "genus": "Zymoseptoria",
+      "phylum": "Ascomycota",
+      "class_name": "Dothideomycetes",
+      "order": "Mycosphaerellales",
+      "family": "Mycosphaerellaceae",
+      "strain": "IPO323",
+      "organism_name": "Zymoseptoria tritici IPO323",
+      "tax_id": 336722,
+      "assembly_name": "MYCGR v2.0",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2011-07-06",
+      "bioproject": "PRJNA19047",
+      "total_bp": 39686251,
+      "scaffold_n50": 2674951,
+      "annotation_name": "Annotation submitted by DOE Joint Genome Institute",
+      "annotation_provider": "DOE Joint Genome Institute",
+      "annotation_release_date": "2020-02-07",
+      "annotation_report_url": null,
+      "gene_count": 10942,
+      "biotypes": {
+        "protein_coding": 10941,
+        "pseudogene": 1
+      },
+      "protein_count": 10941,
+      "protein_coding_genes": 10941,
+      "isoform_count": 0,
+      "named_protein_count": 1376,
+      "hypothetical_protein_count": 9565,
+      "effector_annotated_count": 10,
+      "genes_with_go": 6553,
+      "proteins_with_go": 6553,
+      "go_term_assignments": 26641,
+      "total_aa": 4791524,
+      "mean_protein_aa": 437.9,
+      "example_protein": {
+        "protein_acc": "XP_003847863.1",
+        "product": "hydrophobin-like protein",
+        "length_aa": 152,
+        "sha256": "54fe39903d96f3abe3b5ef4f45be44c09a608d1c6617f92d711731c36e700b54"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000219625.1.json.gz",
+        "genes_bytes": 404376,
+        "proteins_path": "./data/refseq/proteins/GCF_000219625.1.json.gz",
+        "proteins_bytes": 788036,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000219625.1.faa.gz",
+        "protein_faa_bytes": 3053283
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/219/625/GCF_000219625.1_MYCGR_v2.0",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000219625.1_MYCGR_v2.0_assembly_report.txt",
+          "bytes": 3337,
+          "md5": "b9129127eac56ce6cef763476a68b3ad",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/219/625/GCF_000219625.1_MYCGR_v2.0/GCF_000219625.1_MYCGR_v2.0_assembly_report.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000219625.1_MYCGR_v2.0_feature_table.txt.gz",
+          "bytes": 604037,
+          "md5": "79c7bd625b243e2cf48fe763527e7e1e",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/219/625/GCF_000219625.1_MYCGR_v2.0/GCF_000219625.1_MYCGR_v2.0_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000219625.1_MYCGR_v2.0_genomic.gff.gz",
+          "bytes": 2002936,
+          "md5": "6e287ccc0bcaee042b7e936a04ad1f56",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/219/625/GCF_000219625.1_MYCGR_v2.0/GCF_000219625.1_MYCGR_v2.0_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000219625.1_MYCGR_v2.0_protein.faa.gz",
+          "bytes": 3053283,
+          "md5": "bcbb53e333f16d34c74881b4d2ab3b9c",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/219/625/GCF_000219625.1_MYCGR_v2.0/GCF_000219625.1_MYCGR_v2.0_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000219625.1_MYCGR_v2.0_cds_from_genomic.fna.gz",
+          "bytes": 5104828,
+          "md5": "ff4ba6d7bbc091ed73a6da91257bc6c7",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/219/625/GCF_000219625.1_MYCGR_v2.0/GCF_000219625.1_MYCGR_v2.0_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000219625.1_MYCGR_v2.0_rna.fna.gz",
+          "bytes": 4757772,
+          "md5": "5d81f0c3e9ed2ad9303c59e9b2a712ab",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/219/625/GCF_000219625.1_MYCGR_v2.0/GCF_000219625.1_MYCGR_v2.0_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000219625.1_MYCGR_v2.0_gene_ontology.gaf.gz",
+          "bytes": 263750,
+          "md5": "c9b87df37a02bad7be61f2ded9e3c695",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/219/625/GCF_000219625.1_MYCGR_v2.0/GCF_000219625.1_MYCGR_v2.0_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000149245.1",
+      "paired_genbank_accession": "GCA_000149245.3",
+      "matched_genomes_tsv_accession": "GCA_000149245.3",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Cryptococcus neoformans",
+      "genus": "Cryptococcus",
+      "phylum": "Basidiomycota",
+      "class_name": "Tremellomycetes",
+      "order": "Tremellales",
+      "family": "Cryptococcaceae",
+      "strain": "H99",
+      "organism_name": "Cryptococcus neoformans H99",
+      "tax_id": 235443,
+      "assembly_name": "CNA3",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2014-02-07",
+      "bioproject": "PRJNA411",
+      "total_bp": 18891193,
+      "scaffold_n50": 1422463,
+      "annotation_name": "Annotation submitted by Broad Institute",
+      "annotation_provider": "Broad Institute",
+      "annotation_release_date": "2018-04-04",
+      "annotation_report_url": null,
+      "gene_count": 8338,
+      "biotypes": {
+        "protein_coding": 6975,
+        "ncRNA": 1197,
+        "tRNA": 158,
+        "rRNA": 4,
+        "tRNA_pseudogene": 4
+      },
+      "protein_count": 7826,
+      "protein_coding_genes": 6975,
+      "isoform_count": 851,
+      "named_protein_count": 4185,
+      "hypothetical_protein_count": 3641,
+      "effector_annotated_count": 1,
+      "genes_with_go": 4911,
+      "proteins_with_go": 5443,
+      "go_term_assignments": 21836,
+      "total_aa": 4093419,
+      "mean_protein_aa": 523.1,
+      "example_protein": {
+        "protein_acc": "XP_012051086.1",
+        "product": "glucose-repressible alcohol dehydrogenase transcriptional effector",
+        "length_aa": 741,
+        "sha256": "c166822f4ed704effafe27ed5006451d9e3d73942de32e44d672560f36800c86"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000149245.1.json.gz",
+        "genes_bytes": 340956,
+        "proteins_path": "./data/refseq/proteins/GCF_000149245.1.json.gz",
+        "proteins_bytes": 586818,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000149245.1.faa.gz",
+        "protein_faa_bytes": 2504045
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/245/GCF_000149245.1_CNA3",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000149245.1_CNA3_assembly_report.txt",
+          "bytes": 2573,
+          "md5": "e6a4c32a6159ebe33ebfff28105afa09",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/245/GCF_000149245.1_CNA3/GCF_000149245.1_CNA3_assembly_report.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000149245.1_CNA3_feature_table.txt.gz",
+          "bytes": 542603,
+          "md5": "1795da4187ba9c402692463536c99b89",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/245/GCF_000149245.1_CNA3/GCF_000149245.1_CNA3_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000149245.1_CNA3_genomic.gff.gz",
+          "bytes": 1996629,
+          "md5": "3dda352247d3169dd8e344855d89eb42",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/245/GCF_000149245.1_CNA3/GCF_000149245.1_CNA3_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000149245.1_CNA3_protein.faa.gz",
+          "bytes": 2504045,
+          "md5": "b0807cffe8ebcd23df7117192ece5a64",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/245/GCF_000149245.1_CNA3/GCF_000149245.1_CNA3_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000149245.1_CNA3_cds_from_genomic.fna.gz",
+          "bytes": 4145673,
+          "md5": "8d062b7af7e697675648167963e55470",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/245/GCF_000149245.1_CNA3/GCF_000149245.1_CNA3_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000149245.1_CNA3_rna.fna.gz",
+          "bytes": 5350865,
+          "md5": "108154780b0804ab30ff59adfd35d20e",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/245/GCF_000149245.1_CNA3/GCF_000149245.1_CNA3_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000149245.1_CNA3_gene_ontology.gaf.gz",
+          "bytes": 202714,
+          "md5": "33fc0cbc8bb676de6e5eda63f5b033bd",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/245/GCF_000149245.1_CNA3/GCF_000149245.1_CNA3_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000328475.2",
+      "paired_genbank_accession": "GCA_000328475.2",
+      "matched_genomes_tsv_accession": "GCA_000328475.2",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Mycosarcoma maydis",
+      "genus": "Mycosarcoma",
+      "phylum": "Basidiomycota",
+      "class_name": "Ustilaginomycetes",
+      "order": "Ustilaginales",
+      "family": "",
+      "strain": "521",
+      "organism_name": "Mycosarcoma maydis",
+      "tax_id": 5270,
+      "assembly_name": "Umaydis521_2.0",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2015-02-18",
+      "bioproject": "PRJNA1446",
+      "total_bp": 19664356,
+      "scaffold_n50": 884984,
+      "annotation_name": "Annotation submitted by Broad Institute",
+      "annotation_provider": "Broad Institute",
+      "annotation_release_date": "2024-12-03",
+      "annotation_report_url": null,
+      "gene_count": 6907,
+      "biotypes": {
+        "protein_coding": 6762,
+        "tRNA": 111,
+        "rRNA": 34
+      },
+      "protein_count": 6780,
+      "protein_coding_genes": 6762,
+      "isoform_count": 18,
+      "named_protein_count": 1900,
+      "hypothetical_protein_count": 4880,
+      "effector_annotated_count": 14,
+      "genes_with_go": 4849,
+      "proteins_with_go": 4864,
+      "go_term_assignments": 21404,
+      "total_aa": 3999285,
+      "mean_protein_aa": 589.9,
+      "example_protein": {
+        "protein_acc": "XP_011387751.1",
+        "product": "effector family protein Eff1-1",
+        "length_aa": 430,
+        "sha256": "2bc2beb1f4da7a4a9134ae70fc873041299e233d7c3887d1b57fc510a6622609"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000328475.2.json.gz",
+        "genes_bytes": 278298,
+        "proteins_path": "./data/refseq/proteins/GCF_000328475.2.json.gz",
+        "proteins_bytes": 511103,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000328475.2.faa.gz",
+        "protein_faa_bytes": 2502044
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/328/475/GCF_000328475.2_Umaydis521_2.0",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000328475.2_Umaydis521_2.0_assembly_report.txt",
+          "bytes": 3775,
+          "md5": "6f27bc7c7bc1438624ed2a6686db7d8f",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/328/475/GCF_000328475.2_Umaydis521_2.0/GCF_000328475.2_Umaydis521_2.0_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_000328475.2_Umaydis521_2.0_feature_count.txt",
+          "bytes": 570,
+          "md5": "db30d605674c4b6b10cdc49042462197",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/328/475/GCF_000328475.2_Umaydis521_2.0/GCF_000328475.2_Umaydis521_2.0_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000328475.2_Umaydis521_2.0_feature_table.txt.gz",
+          "bytes": 366268,
+          "md5": "e9e485d0bea665af87174681d18ebe2d",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/328/475/GCF_000328475.2_Umaydis521_2.0/GCF_000328475.2_Umaydis521_2.0_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000328475.2_Umaydis521_2.0_genomic.gff.gz",
+          "bytes": 1004381,
+          "md5": "e4959fa86eae958c974d572d151e692d",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/328/475/GCF_000328475.2_Umaydis521_2.0/GCF_000328475.2_Umaydis521_2.0_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000328475.2_Umaydis521_2.0_protein.faa.gz",
+          "bytes": 2502044,
+          "md5": "92b5684a93fe8bfe764f5b07e59ffbca",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/328/475/GCF_000328475.2_Umaydis521_2.0/GCF_000328475.2_Umaydis521_2.0_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000328475.2_Umaydis521_2.0_cds_from_genomic.fna.gz",
+          "bytes": 3960644,
+          "md5": "64e12876d791e445f52a32a093d1b285",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/328/475/GCF_000328475.2_Umaydis521_2.0/GCF_000328475.2_Umaydis521_2.0_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000328475.2_Umaydis521_2.0_rna.fna.gz",
+          "bytes": 3716114,
+          "md5": "fa72d3df4ec5d7b3ed5e38f6d6d5c073",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/328/475/GCF_000328475.2_Umaydis521_2.0/GCF_000328475.2_Umaydis521_2.0_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000328475.2_Umaydis521_2.0_gene_ontology.gaf.gz",
+          "bytes": 202018,
+          "md5": "89eca84449099dc4c022acfc3bed5566",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/328/475/GCF_000328475.2_Umaydis521_2.0/GCF_000328475.2_Umaydis521_2.0_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000149925.1",
+      "paired_genbank_accession": "GCA_000149925.1",
+      "matched_genomes_tsv_accession": "GCA_000149925.1",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Puccinia graminis",
+      "genus": "Puccinia",
+      "phylum": "Basidiomycota",
+      "class_name": "Pucciniomycetes",
+      "order": "Pucciniales",
+      "family": "Pucciniaceae",
+      "strain": "CRL 75-36-700-3",
+      "organism_name": "Puccinia graminis f. sp. tritici CRL 75-36-700-3",
+      "tax_id": 418459,
+      "assembly_name": "ASM14992v1",
+      "assembly_level": "Scaffold",
+      "refseq_category": "reference genome",
+      "release_date": "2008-08-26",
+      "bioproject": "PRJNA18535",
+      "total_bp": 88644628,
+      "scaffold_n50": 964966,
+      "annotation_name": "Annotation submitted by Broad Institute",
+      "annotation_provider": "Broad Institute",
+      "annotation_release_date": "2023-11-13",
+      "annotation_report_url": null,
+      "gene_count": 16308,
+      "biotypes": {
+        "protein_coding": 15799,
+        "tRNA": 428,
+        "tRNA_pseudogene": 73,
+        "rRNA": 8
+      },
+      "protein_count": 15978,
+      "protein_coding_genes": 15799,
+      "isoform_count": 179,
+      "named_protein_count": 1288,
+      "hypothetical_protein_count": 14690,
+      "effector_annotated_count": 0,
+      "genes_with_go": 6046,
+      "proteins_with_go": 6168,
+      "go_term_assignments": 25942,
+      "total_aa": 6308312,
+      "mean_protein_aa": 394.8,
+      "example_protein": {
+        "protein_acc": "XP_003307066.2",
+        "product": "protein phosphatase 5",
+        "length_aa": 623,
+        "sha256": "350ec3e93316ccdcdcfbd92d4baea36b507829be0390c0d5f0844f9dcd4be23a"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000149925.1.json.gz",
+        "genes_bytes": 547937,
+        "proteins_path": "./data/refseq/proteins/GCF_000149925.1.json.gz",
+        "proteins_bytes": 1071395,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000149925.1.faa.gz",
+        "protein_faa_bytes": 3948644
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/925/GCF_000149925.1_ASM14992v1",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000149925.1_ASM14992v1_assembly_report.txt",
+          "bytes": 38079,
+          "md5": "f26678f923bafe18e230783c8c3b791c",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/925/GCF_000149925.1_ASM14992v1/GCF_000149925.1_ASM14992v1_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_000149925.1_ASM14992v1_feature_count.txt",
+          "bytes": 977,
+          "md5": "ef7e99b9c3200bd4a92046a9301ed3a1",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/925/GCF_000149925.1_ASM14992v1/GCF_000149925.1_ASM14992v1_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000149925.1_ASM14992v1_feature_table.txt.gz",
+          "bytes": 886214,
+          "md5": "c56926b77c41ed61a9ed3d89c0fcbe26",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/925/GCF_000149925.1_ASM14992v1/GCF_000149925.1_ASM14992v1_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000149925.1_ASM14992v1_genomic.gff.gz",
+          "bytes": 3138779,
+          "md5": "52e264fea04ecbd54327f36e1617f457",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/925/GCF_000149925.1_ASM14992v1/GCF_000149925.1_ASM14992v1_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000149925.1_ASM14992v1_protein.faa.gz",
+          "bytes": 3948644,
+          "md5": "fab3748006494fb7e0c75b6a1476512c",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/925/GCF_000149925.1_ASM14992v1/GCF_000149925.1_ASM14992v1_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000149925.1_ASM14992v1_cds_from_genomic.fna.gz",
+          "bytes": 6834749,
+          "md5": "01c414b301f94e926f800ffe6abfdba8",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/925/GCF_000149925.1_ASM14992v1/GCF_000149925.1_ASM14992v1_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000149925.1_ASM14992v1_rna.fna.gz",
+          "bytes": 6820533,
+          "md5": "1a0191a51170cf574aa2b8ebf64d8ec9",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/925/GCF_000149925.1_ASM14992v1/GCF_000149925.1_ASM14992v1_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000149925.1_ASM14992v1_gene_ontology.gaf.gz",
+          "bytes": 237305,
+          "md5": "bbe27cfa490020c55a83e6d7eba5c907",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/925/GCF_000149925.1_ASM14992v1/GCF_000149925.1_ASM14992v1_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_021901695.1",
+      "paired_genbank_accession": "GCA_021901695.1",
+      "matched_genomes_tsv_accession": "GCA_021901695.1",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Puccinia striiformis",
+      "genus": "Puccinia",
+      "phylum": "Basidiomycota",
+      "class_name": "Pucciniomycetes",
+      "order": "Pucciniales",
+      "family": "Pucciniaceae",
+      "strain": "134E16A+17+33+",
+      "organism_name": "Puccinia striiformis f. sp. tritici",
+      "tax_id": 168172,
+      "assembly_name": "Pst134E36_v1_pri",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2022-02-03",
+      "bioproject": "PRJNA749614",
+      "total_bp": 89491239,
+      "scaffold_n50": 4700190,
+      "annotation_name": "Annotation submitted by Australian National University",
+      "annotation_provider": "Australian National University",
+      "annotation_release_date": "2023-12-29",
+      "annotation_report_url": null,
+      "gene_count": 17813,
+      "biotypes": {
+        "protein_coding": 17118,
+        "tRNA": 695
+      },
+      "protein_count": 18011,
+      "protein_coding_genes": 17118,
+      "isoform_count": 893,
+      "named_protein_count": 9,
+      "hypothetical_protein_count": 18002,
+      "effector_annotated_count": 0,
+      "genes_with_go": 6678,
+      "proteins_with_go": 7296,
+      "go_term_assignments": 28581,
+      "total_aa": 7019678,
+      "mean_protein_aa": 389.7,
+      "example_protein": {
+        "protein_acc": "XP_047798997.1",
+        "product": "actin",
+        "length_aa": 375,
+        "sha256": "ae5068c78c5b3a9571b23c2cc257199df2cee7abe38ec6cb634b8c1ca4296399"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_021901695.1.json.gz",
+        "genes_bytes": 550622,
+        "proteins_path": "./data/refseq/proteins/GCF_021901695.1.json.gz",
+        "proteins_bytes": 1160422,
+        "protein_faa_path": "./data/refseq/seqs/GCF_021901695.1.faa.gz",
+        "protein_faa_bytes": 3986542
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/901/695/GCF_021901695.1_Pst134E36_v1_pri",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_021901695.1_Pst134E36_v1_pri_assembly_report.txt",
+          "bytes": 20206,
+          "md5": "4dc8abc88a9587e1fab5ef00bd361db3",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/901/695/GCF_021901695.1_Pst134E36_v1_pri/GCF_021901695.1_Pst134E36_v1_pri_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_021901695.1_Pst134E36_v1_pri_feature_count.txt",
+          "bytes": 450,
+          "md5": "7145ba645fd75c77eb44b700ee0cdae3",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/901/695/GCF_021901695.1_Pst134E36_v1_pri/GCF_021901695.1_Pst134E36_v1_pri_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_021901695.1_Pst134E36_v1_pri_feature_table.txt.gz",
+          "bytes": 965490,
+          "md5": "a4a39926cdc646d6b6d3316568ef0f86",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/901/695/GCF_021901695.1_Pst134E36_v1_pri/GCF_021901695.1_Pst134E36_v1_pri_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_021901695.1_Pst134E36_v1_pri_genomic.gff.gz",
+          "bytes": 3335959,
+          "md5": "a7b04b3b52094135c9a3e742139a028a",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/901/695/GCF_021901695.1_Pst134E36_v1_pri/GCF_021901695.1_Pst134E36_v1_pri_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_021901695.1_Pst134E36_v1_pri_protein.faa.gz",
+          "bytes": 3986542,
+          "md5": "f3d6e7dc925afd72c5e89d826ca9f6a0",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/901/695/GCF_021901695.1_Pst134E36_v1_pri/GCF_021901695.1_Pst134E36_v1_pri_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_021901695.1_Pst134E36_v1_pri_cds_from_genomic.fna.gz",
+          "bytes": 7093943,
+          "md5": "633b5caafe3f39ef99c3075eceaa59cd",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/901/695/GCF_021901695.1_Pst134E36_v1_pri/GCF_021901695.1_Pst134E36_v1_pri_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_021901695.1_Pst134E36_v1_pri_rna.fna.gz",
+          "bytes": 7313667,
+          "md5": "64e9e5052f9e4dfd6e6b9c8b4bb233d5",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/901/695/GCF_021901695.1_Pst134E36_v1_pri/GCF_021901695.1_Pst134E36_v1_pri_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_021901695.1_Pst134E36_v1_pri_gene_ontology.gaf.gz",
+          "bytes": 255733,
+          "md5": "c28eaeec8e8a7a9c2b75fc792e8e9ec5",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/901/695/GCF_021901695.1_Pst134E36_v1_pri/GCF_021901695.1_Pst134E36_v1_pri_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000203795.2",
+      "paired_genbank_accession": "GCA_000203795.2",
+      "matched_genomes_tsv_accession": "GCA_000203795.2",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Batrachochytrium dendrobatidis",
+      "genus": "Batrachochytrium",
+      "phylum": "Chytridiomycota",
+      "class_name": "Chytridiomycetes",
+      "order": "Rhizophydiales",
+      "family": "",
+      "strain": "JAM81",
+      "organism_name": "Batrachochytrium dendrobatidis JAM81",
+      "tax_id": 684364,
+      "assembly_name": "v1.1",
+      "assembly_level": "Scaffold",
+      "refseq_category": "reference genome",
+      "release_date": "2011-04-12",
+      "bioproject": "PRJNA41157",
+      "total_bp": 23810896,
+      "scaffold_n50": 1484462,
+      "annotation_name": "Annotation submitted by US DOE Joint Genome Institute (JGI-PGF)",
+      "annotation_provider": "US DOE Joint Genome Institute (JGI-PGF)",
+      "annotation_release_date": "2024-01-18",
+      "annotation_report_url": null,
+      "gene_count": 8386,
+      "biotypes": {
+        "protein_coding": 8386
+      },
+      "protein_count": 8386,
+      "protein_coding_genes": 8386,
+      "isoform_count": 0,
+      "named_protein_count": 931,
+      "hypothetical_protein_count": 7455,
+      "effector_annotated_count": 0,
+      "genes_with_go": 5279,
+      "proteins_with_go": 5279,
+      "go_term_assignments": 23349,
+      "total_aa": 3802799,
+      "mean_protein_aa": 453.5,
+      "example_protein": {
+        "protein_acc": "XP_006674879.1",
+        "product": "27S pre-rRNA (guanosine2922-2'-O)-methyltransferase, partial",
+        "length_aa": 834,
+        "sha256": "d305cbdfea4fb1eb077df052db3571c87d128032925c2b416b4e97a4f0b55b29"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000203795.2.json.gz",
+        "genes_bytes": 319481,
+        "proteins_path": "./data/refseq/proteins/GCF_000203795.2.json.gz",
+        "proteins_bytes": 606626,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000203795.2.faa.gz",
+        "protein_faa_bytes": 2382254
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/795/GCF_000203795.2_v1.1",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000203795.2_v1.1_assembly_report.txt",
+          "bytes": 7216,
+          "md5": "c03fbbde7ba051d0f98a6734f74a3d45",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/795/GCF_000203795.2_v1.1/GCF_000203795.2_v1.1_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_000203795.2_v1.1_feature_count.txt",
+          "bytes": 315,
+          "md5": "481c47beae4aae04deee9bdc93f846d2",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/795/GCF_000203795.2_v1.1/GCF_000203795.2_v1.1_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000203795.2_v1.1_feature_table.txt.gz",
+          "bytes": 461876,
+          "md5": "42624cb469eaa9ab199c3755b7bc3740",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/795/GCF_000203795.2_v1.1/GCF_000203795.2_v1.1_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000203795.2_v1.1_genomic.gff.gz",
+          "bytes": 1907009,
+          "md5": "4b4409a61db0897668982e8671b0df34",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/795/GCF_000203795.2_v1.1/GCF_000203795.2_v1.1_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000203795.2_v1.1_protein.faa.gz",
+          "bytes": 2382254,
+          "md5": "9cfe46e065f9feeb95de0bb7a776d6de",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/795/GCF_000203795.2_v1.1/GCF_000203795.2_v1.1_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000203795.2_v1.1_cds_from_genomic.fna.gz",
+          "bytes": 4116771,
+          "md5": "05145d2224c8dbf0d29f0659b189c6e7",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/795/GCF_000203795.2_v1.1/GCF_000203795.2_v1.1_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000203795.2_v1.1_rna.fna.gz",
+          "bytes": 3658371,
+          "md5": "5880ef0d7cae1d16b4cf2f51943cc7e9",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/795/GCF_000203795.2_v1.1/GCF_000203795.2_v1.1_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000203795.2_v1.1_gene_ontology.gaf.gz",
+          "bytes": 214598,
+          "md5": "86ea5dfc9ce25a6e06d6970bd4a5e9a9",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/795/GCF_000203795.2_v1.1/GCF_000203795.2_v1.1_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_026210795.1",
+      "paired_genbank_accession": "GCA_026210795.1",
+      "matched_genomes_tsv_accession": "GCA_026210795.1",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Rhizophagus irregularis",
+      "genus": "Rhizophagus",
+      "phylum": "Glomeromycota",
+      "class_name": "Glomeromycetes",
+      "order": "Glomerales",
+      "family": "Glomeraceae",
+      "strain": "DAOM-197198",
+      "organism_name": "Rhizophagus irregularis",
+      "tax_id": 588596,
+      "assembly_name": "ASM2621079v1",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2022-11-16",
+      "bioproject": "PRJNA885267",
+      "total_bp": 146773001,
+      "scaffold_n50": 5085394,
+      "annotation_name": "Annotation submitted by Royal Botanic Gardens Kew",
+      "annotation_provider": "Royal Botanic Gardens Kew",
+      "annotation_release_date": "2024-06-26",
+      "annotation_report_url": null,
+      "gene_count": 30147,
+      "biotypes": {
+        "protein_coding": 30147
+      },
+      "protein_count": 31153,
+      "protein_coding_genes": 30147,
+      "isoform_count": 1006,
+      "named_protein_count": 703,
+      "hypothetical_protein_count": 30450,
+      "effector_annotated_count": 0,
+      "genes_with_go": 11080,
+      "proteins_with_go": 11644,
+      "go_term_assignments": 41943,
+      "total_aa": 10949905,
+      "mean_protein_aa": 351.5,
+      "example_protein": {
+        "protein_acc": "XP_025164679.1",
+        "product": "U6 snRNA-associated Sm-like protein LSm2",
+        "length_aa": 103,
+        "sha256": "6fb410a1930c488a8b42be4989e603cf237bdb86a922abd92df97097a0b89294"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_026210795.1.json.gz",
+        "genes_bytes": 944763,
+        "proteins_path": "./data/refseq/proteins/GCF_026210795.1.json.gz",
+        "proteins_bytes": 2001590,
+        "protein_faa_path": "./data/refseq/seqs/GCF_026210795.1.faa.gz",
+        "protein_faa_bytes": 6446937
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/210/795/GCF_026210795.1_ASM2621079v1",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_026210795.1_ASM2621079v1_assembly_report.txt",
+          "bytes": 3975,
+          "md5": "19d7e1ea338e050d5431f7da37e68bf8",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/210/795/GCF_026210795.1_ASM2621079v1/GCF_026210795.1_ASM2621079v1_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_026210795.1_ASM2621079v1_feature_count.txt",
+          "bytes": 321,
+          "md5": "2be091e946f0f4a0e26c45fbfdaf605e",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/210/795/GCF_026210795.1_ASM2621079v1/GCF_026210795.1_ASM2621079v1_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_026210795.1_ASM2621079v1_feature_table.txt.gz",
+          "bytes": 1692110,
+          "md5": "59007c3ffcb09828259369155bc30ddd",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/210/795/GCF_026210795.1_ASM2621079v1/GCF_026210795.1_ASM2621079v1_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_026210795.1_ASM2621079v1_genomic.gff.gz",
+          "bytes": 6063086,
+          "md5": "383e402277af50e899e1b418e5129fe5",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/210/795/GCF_026210795.1_ASM2621079v1/GCF_026210795.1_ASM2621079v1_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_026210795.1_ASM2621079v1_protein.faa.gz",
+          "bytes": 6446937,
+          "md5": "5a991ba5811cac0419b3b745c588ead9",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/210/795/GCF_026210795.1_ASM2621079v1/GCF_026210795.1_ASM2621079v1_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_026210795.1_ASM2621079v1_cds_from_genomic.fna.gz",
+          "bytes": 11343587,
+          "md5": "3530343016b382b43f58c4247adea9ce",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/210/795/GCF_026210795.1_ASM2621079v1/GCF_026210795.1_ASM2621079v1_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_026210795.1_ASM2621079v1_rna.fna.gz",
+          "bytes": 10505814,
+          "md5": "a8e5db5945a8a0a6721667a03c6079b6",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/210/795/GCF_026210795.1_ASM2621079v1/GCF_026210795.1_ASM2621079v1_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_026210795.1_ASM2621079v1_gene_ontology.gaf.gz",
+          "bytes": 361096,
+          "md5": "4b2be52820d5e0f45d775917cbd3a2f2",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/210/795/GCF_026210795.1_ASM2621079v1/GCF_026210795.1_ASM2621079v1_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000091225.2",
+      "paired_genbank_accession": "GCA_000091225.2",
+      "matched_genomes_tsv_accession": "GCA_000091225.2",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Encephalitozoon cuniculi",
+      "genus": "Encephalitozoon",
+      "phylum": "Microsporidia",
+      "class_name": "",
+      "order": "",
+      "family": "Unikaryonidae",
+      "strain": "GB-M1",
+      "organism_name": "Encephalitozoon cuniculi GB-M1",
+      "tax_id": 284813,
+      "assembly_name": "ASM9122v2",
+      "assembly_level": "Chromosome",
+      "refseq_category": "reference genome",
+      "release_date": "2017-03-09",
+      "bioproject": "PRJNA13833",
+      "total_bp": 2497519,
+      "scaffold_n50": 220294,
+      "annotation_name": "Annotation submitted by Genoscope",
+      "annotation_provider": "Genoscope",
+      "annotation_release_date": "2022-12-22",
+      "annotation_report_url": null,
+      "gene_count": 2155,
+      "biotypes": {
+        "protein_coding": 2122,
+        "tRNA": 24,
+        "rRNA": 7,
+        "snRNA": 2
+      },
+      "protein_count": 2122,
+      "protein_coding_genes": 2122,
+      "isoform_count": 0,
+      "named_protein_count": 479,
+      "hypothetical_protein_count": 1643,
+      "effector_annotated_count": 0,
+      "genes_with_go": 1249,
+      "proteins_with_go": 1249,
+      "go_term_assignments": 6043,
+      "total_aa": 715721,
+      "mean_protein_aa": 337.3,
+      "example_protein": {
+        "protein_acc": "NP_001402103.1",
+        "product": "dihydrofolate reductase",
+        "length_aa": 205,
+        "sha256": "41d49d9f690fd2a4e42b1d5fe17458d74ab2988ec239ede2d4b9f26b14b493fd"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000091225.2.json.gz",
+        "genes_bytes": 79342,
+        "proteins_path": "./data/refseq/proteins/GCF_000091225.2.json.gz",
+        "proteins_bytes": 151562,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000091225.2.faa.gz",
+        "protein_faa_bytes": 458059
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/225/GCF_000091225.2_ASM9122v2",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000091225.2_ASM9122v2_assembly_report.txt",
+          "bytes": 2056,
+          "md5": "e8218da01053168f10c4009f2b8982ea",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/225/GCF_000091225.2_ASM9122v2/GCF_000091225.2_ASM9122v2_assembly_report.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000091225.2_ASM9122v2_feature_table.txt.gz",
+          "bytes": 106868,
+          "md5": "5c2e8abcde5facbae00cab5065106574",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/225/GCF_000091225.2_ASM9122v2/GCF_000091225.2_ASM9122v2_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000091225.2_ASM9122v2_genomic.gff.gz",
+          "bytes": 340303,
+          "md5": "8dafe31b3b8f409d452b183091aa07cb",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/225/GCF_000091225.2_ASM9122v2/GCF_000091225.2_ASM9122v2_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000091225.2_ASM9122v2_protein.faa.gz",
+          "bytes": 458059,
+          "md5": "b76a121c9be57bd939db180ae1852df1",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/225/GCF_000091225.2_ASM9122v2/GCF_000091225.2_ASM9122v2_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000091225.2_ASM9122v2_cds_from_genomic.fna.gz",
+          "bytes": 794578,
+          "md5": "d2a0e72761db3881f938c6e08bfabbed",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/225/GCF_000091225.2_ASM9122v2/GCF_000091225.2_ASM9122v2_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000091225.2_ASM9122v2_rna.fna.gz",
+          "bytes": 677193,
+          "md5": "01187a83854164e7d2c3e783a02f9229",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/225/GCF_000091225.2_ASM9122v2/GCF_000091225.2_ASM9122v2_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000091225.2_ASM9122v2_gene_ontology.gaf.gz",
+          "bytes": 56749,
+          "md5": "380e542f85aeb10c762f011760d26ce4",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/225/GCF_000091225.2_ASM9122v2/GCF_000091225.2_ASM9122v2_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_001638985.1",
+      "paired_genbank_accession": "GCA_001638985.2",
+      "matched_genomes_tsv_accession": "GCA_001638985.2",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Phycomyces blakesleeanus",
+      "genus": "Phycomyces",
+      "phylum": "Mucoromycota",
+      "class_name": "Mucoromycetes",
+      "order": "Mucorales",
+      "family": "Phycomycetaceae",
+      "strain": "NRRL 1555(-)",
+      "organism_name": "Phycomyces blakesleeanus NRRL 1555(-)",
+      "tax_id": 763407,
+      "assembly_name": "Phybl2",
+      "assembly_level": "Scaffold",
+      "refseq_category": "reference genome",
+      "release_date": "2016-05-06",
+      "bioproject": "PRJNA61391",
+      "total_bp": 53939167,
+      "scaffold_n50": 1515579,
+      "annotation_name": "Annotation submitted by NCBI RefSeq",
+      "annotation_provider": "NCBI RefSeq",
+      "annotation_release_date": "2016-09-22",
+      "annotation_report_url": null,
+      "gene_count": 16850,
+      "biotypes": {
+        "protein_coding": 16542,
+        "tRNA": 308
+      },
+      "protein_count": 16543,
+      "protein_coding_genes": 16542,
+      "isoform_count": 1,
+      "named_protein_count": 1552,
+      "hypothetical_protein_count": 14991,
+      "effector_annotated_count": 5,
+      "genes_with_go": 7831,
+      "proteins_with_go": 7832,
+      "go_term_assignments": 32228,
+      "total_aa": 5836729,
+      "mean_protein_aa": 352.8,
+      "example_protein": {
+        "protein_acc": "XP_018283883.1",
+        "product": "secreted LysM domain-containing protein",
+        "length_aa": 192,
+        "sha256": "4ec4f7d115d4100a378e55f4347611d26c6a45e7db6cbf62263787295cfd9705"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_001638985.1.json.gz",
+        "genes_bytes": 587449,
+        "proteins_path": "./data/refseq/proteins/GCF_001638985.1.json.gz",
+        "proteins_bytes": 1142701,
+        "protein_faa_path": "./data/refseq/seqs/GCF_001638985.1.faa.gz",
+        "protein_faa_bytes": 3651203
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/638/985/GCF_001638985.1_Phybl2",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_001638985.1_Phybl2_assembly_report.txt",
+          "bytes": 8975,
+          "md5": "74c08be41fed60ad6dc07b1a12f1fb67",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/638/985/GCF_001638985.1_Phybl2/GCF_001638985.1_Phybl2_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_001638985.1_Phybl2_feature_count.txt",
+          "bytes": 450,
+          "md5": "a6c4df5022ac8ef4dc21a6dca63eef9a",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/638/985/GCF_001638985.1_Phybl2/GCF_001638985.1_Phybl2_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_001638985.1_Phybl2_feature_table.txt.gz",
+          "bytes": 901669,
+          "md5": "b79ccebc75de43201cb3aa3ea1766f1b",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/638/985/GCF_001638985.1_Phybl2/GCF_001638985.1_Phybl2_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_001638985.1_Phybl2_genomic.gff.gz",
+          "bytes": 3553409,
+          "md5": "6f0a66ea5e36f44d6f50554c0091b9b1",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/638/985/GCF_001638985.1_Phybl2/GCF_001638985.1_Phybl2_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_001638985.1_Phybl2_protein.faa.gz",
+          "bytes": 3651203,
+          "md5": "d632a014de2953b2aeb684a93ccc802c",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/638/985/GCF_001638985.1_Phybl2/GCF_001638985.1_Phybl2_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_001638985.1_Phybl2_cds_from_genomic.fna.gz",
+          "bytes": 6613963,
+          "md5": "a0c73f259d069b8588c8fc0fd05bf539",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/638/985/GCF_001638985.1_Phybl2/GCF_001638985.1_Phybl2_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_001638985.1_Phybl2_rna.fna.gz",
+          "bytes": 5655527,
+          "md5": "39dc1c19537708aca29ac9d8978af405",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/638/985/GCF_001638985.1_Phybl2/GCF_001638985.1_Phybl2_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_001638985.1_Phybl2_gene_ontology.gaf.gz",
+          "bytes": 305741,
+          "md5": "85a29634030c62f5ac155038d482fc2c",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/638/985/GCF_001638985.1_Phybl2/GCF_001638985.1_Phybl2_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_000149305.1",
+      "paired_genbank_accession": "GCA_000149305.1",
+      "matched_genomes_tsv_accession": "GCA_000149305.1",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": true,
+      "species": "Rhizopus delemar",
+      "genus": "Rhizopus",
+      "phylum": "Mucoromycota",
+      "class_name": "Mucoromycetes",
+      "order": "Mucorales",
+      "family": "Rhizopodaceae",
+      "strain": "RA 99-880",
+      "organism_name": "Rhizopus delemar RA 99-880",
+      "tax_id": 246409,
+      "assembly_name": "RO3",
+      "assembly_level": "Scaffold",
+      "refseq_category": "reference genome",
+      "release_date": "2009-05-27",
+      "bioproject": "PRJNA13066",
+      "total_bp": 46087117,
+      "scaffold_n50": 3104119,
+      "annotation_name": "Annotation submitted by Broad Institute",
+      "annotation_provider": "Broad Institute",
+      "annotation_release_date": "2024-09-04",
+      "annotation_report_url": null,
+      "gene_count": 17703,
+      "biotypes": {
+        "protein_coding": 17459,
+        "tRNA": 238,
+        "rRNA": 5,
+        "tRNA_pseudogene": 1
+      },
+      "protein_count": 17459,
+      "protein_coding_genes": 17459,
+      "isoform_count": 0,
+      "named_protein_count": 1298,
+      "hypothetical_protein_count": 16161,
+      "effector_annotated_count": 0,
+      "genes_with_go": 9796,
+      "proteins_with_go": 9796,
+      "go_term_assignments": 40093,
+      "total_aa": 5971044,
+      "mean_protein_aa": 342.0,
+      "example_protein": {
+        "protein_acc": "XP_067510697.1",
+        "product": "G-alpha protein",
+        "length_aa": 335,
+        "sha256": "dd2bf91c1dff5e5f1d22a842de715b89a0449a6240d68a53bbca7c239d9ecd09"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_000149305.1.json.gz",
+        "genes_bytes": 595438,
+        "proteins_path": "./data/refseq/proteins/GCF_000149305.1.json.gz",
+        "proteins_bytes": 1181010,
+        "protein_faa_path": "./data/refseq/seqs/GCF_000149305.1.faa.gz",
+        "protein_faa_bytes": 3722438
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/305/GCF_000149305.1_RO3",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_000149305.1_RO3_assembly_report.txt",
+          "bytes": 9008,
+          "md5": "18d98cdf211a7e1d440be9bc63b0cffe",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/305/GCF_000149305.1_RO3/GCF_000149305.1_RO3_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_000149305.1_RO3_feature_count.txt",
+          "bytes": 973,
+          "md5": "f4fd3cccae765e040f5703f4749c82d3",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/305/GCF_000149305.1_RO3/GCF_000149305.1_RO3_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_000149305.1_RO3_feature_table.txt.gz",
+          "bytes": 844280,
+          "md5": "906c38d6507d31b436dfe80a3c686490",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/305/GCF_000149305.1_RO3/GCF_000149305.1_RO3_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_000149305.1_RO3_genomic.gff.gz",
+          "bytes": 2926260,
+          "md5": "3573f50427716a53c7c5d9e0532c9f5e",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/305/GCF_000149305.1_RO3/GCF_000149305.1_RO3_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_000149305.1_RO3_protein.faa.gz",
+          "bytes": 3722438,
+          "md5": "9292802859d745adf82e2d1d1ac11149",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/305/GCF_000149305.1_RO3/GCF_000149305.1_RO3_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_000149305.1_RO3_cds_from_genomic.fna.gz",
+          "bytes": 6398883,
+          "md5": "f4af0495076d3f73a5ef607c215c64d1",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/305/GCF_000149305.1_RO3/GCF_000149305.1_RO3_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_000149305.1_RO3_rna.fna.gz",
+          "bytes": 5499146,
+          "md5": "39e0e6652e7f7eaf798de59d7f69dd19",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/305/GCF_000149305.1_RO3/GCF_000149305.1_RO3_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_000149305.1_RO3_gene_ontology.gaf.gz",
+          "bytes": 372858,
+          "md5": "3b0c64ac8e4f690b851276251c4cfc6b",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/305/GCF_000149305.1_RO3/GCF_000149305.1_RO3_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_041956535.1",
+      "paired_genbank_accession": "GCA_041956535.1",
+      "matched_genomes_tsv_accession": "GCA_041956535.1",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": false,
+      "species": "Calcarisporiella thermophila",
+      "genus": "Calcarisporiella",
+      "phylum": "Calcarisporiellomycota",
+      "class_name": "Calcarisporiellomycetes",
+      "order": "Calcarisporiellales",
+      "family": "Calcarisporiellaceae",
+      "strain": "CBS 279.70",
+      "organism_name": "Calcarisporiella thermophila",
+      "tax_id": 911321,
+      "assembly_name": "Calth1",
+      "assembly_level": "Scaffold",
+      "refseq_category": "reference genome",
+      "release_date": "2024-09-16",
+      "bioproject": "PRJNA1064976",
+      "total_bp": 28155144,
+      "scaffold_n50": 849248,
+      "annotation_name": "Annotation submitted by DOE Joint Genome Institute",
+      "annotation_provider": "DOE Joint Genome Institute",
+      "annotation_release_date": "2024-10-23",
+      "annotation_report_url": null,
+      "gene_count": 12118,
+      "biotypes": {
+        "protein_coding": 11722,
+        "tRNA": 396
+      },
+      "protein_count": 11722,
+      "protein_coding_genes": 11722,
+      "isoform_count": 0,
+      "named_protein_count": 250,
+      "hypothetical_protein_count": 11472,
+      "effector_annotated_count": 0,
+      "genes_with_go": 7757,
+      "proteins_with_go": 7757,
+      "go_term_assignments": 33801,
+      "total_aa": 5007193,
+      "mean_protein_aa": 427.2,
+      "example_protein": {
+        "protein_acc": "XP_069245471.1",
+        "product": "mitochondrial 37S ribosomal protein mS29",
+        "length_aa": 345,
+        "sha256": "000fd08f5c73f4a838eb7c6be6cf28207c6da64eeaaa3f2bef569f7126553707"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_041956535.1.json.gz",
+        "genes_bytes": 412687,
+        "proteins_path": "./data/refseq/proteins/GCF_041956535.1.json.gz",
+        "proteins_bytes": 814948,
+        "protein_faa_path": "./data/refseq/seqs/GCF_041956535.1.faa.gz",
+        "protein_faa_bytes": 3138700
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/535/GCF_041956535.1_Calth1",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_041956535.1_Calth1_assembly_report.txt",
+          "bytes": 12465,
+          "md5": "499161cb5e52d95160b6b7379108c47a",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/535/GCF_041956535.1_Calth1/GCF_041956535.1_Calth1_assembly_report.txt"
+        },
+        "feature_count.txt": {
+          "filename": "GCF_041956535.1_Calth1_feature_count.txt",
+          "bytes": 450,
+          "md5": "abdd6c989d6fb2f7ae37dcb6ca6ca383",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/535/GCF_041956535.1_Calth1/GCF_041956535.1_Calth1_feature_count.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_041956535.1_Calth1_feature_table.txt.gz",
+          "bytes": 563398,
+          "md5": "9fd63481a7339a1f15b753477725da20",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/535/GCF_041956535.1_Calth1/GCF_041956535.1_Calth1_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_041956535.1_Calth1_genomic.gff.gz",
+          "bytes": 2399737,
+          "md5": "6d94fcb7c03583b7f0f574fd32933427",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/535/GCF_041956535.1_Calth1/GCF_041956535.1_Calth1_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_041956535.1_Calth1_protein.faa.gz",
+          "bytes": 3138700,
+          "md5": "20f298a9fef81f84d50987a7a4dd6f61",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/535/GCF_041956535.1_Calth1/GCF_041956535.1_Calth1_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_041956535.1_Calth1_cds_from_genomic.fna.gz",
+          "bytes": 5526162,
+          "md5": "01ec253147d9a2d8d79f8ae8dc5ab3d8",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/535/GCF_041956535.1_Calth1/GCF_041956535.1_Calth1_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_041956535.1_Calth1_rna.fna.gz",
+          "bytes": 4671449,
+          "md5": "c7e6143d40008b7cb123677bc86302ab",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/535/GCF_041956535.1_Calth1/GCF_041956535.1_Calth1_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_041956535.1_Calth1_gene_ontology.gaf.gz",
+          "bytes": 322678,
+          "md5": "c5a9ba8de732cb394a86a37bcd62f506",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/535/GCF_041956535.1_Calth1/GCF_041956535.1_Calth1_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_002104995.1",
+      "paired_genbank_accession": "GCA_002104995.1",
+      "matched_genomes_tsv_accession": "GCA_002104995.1",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": false,
+      "species": "Linderina pennispora",
+      "genus": "Linderina",
+      "phylum": "Kickxellomycota",
+      "class_name": "Kickxellomycetes",
+      "order": "Kickxellales",
+      "family": "Kickxellaceae",
+      "strain": "ATCC 12442",
+      "organism_name": "Linderina pennispora",
+      "tax_id": 61395,
+      "assembly_name": "Linpe1",
+      "assembly_level": "Contig",
+      "refseq_category": "reference genome",
+      "release_date": "2017-04-20",
+      "bioproject": "PRJNA243942",
+      "total_bp": 26202545,
+      "scaffold_n50": 908848,
+      "annotation_name": "Annotation submitted by DOE Joint Genome Institute",
+      "annotation_provider": "DOE Joint Genome Institute",
+      "annotation_release_date": "2022-04-18",
+      "annotation_report_url": null,
+      "gene_count": 9583,
+      "biotypes": {
+        "protein_coding": 9350,
+        "tRNA": 233
+      },
+      "protein_count": 9350,
+      "protein_coding_genes": 9350,
+      "isoform_count": 0,
+      "named_protein_count": 3643,
+      "hypothetical_protein_count": 5707,
+      "effector_annotated_count": 2,
+      "genes_with_go": 5690,
+      "proteins_with_go": 5690,
+      "go_term_assignments": 24422,
+      "total_aa": 3598804,
+      "mean_protein_aa": 384.9,
+      "example_protein": {
+        "protein_acc": "XP_040741702.1",
+        "product": "Nep1-domain-containing protein",
+        "length_aa": 248,
+        "sha256": "21b0aba5d13ebb2242f764a43f4bedc04e92ee2e3be6e44236d4cff82d2edb41"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_002104995.1.json.gz",
+        "genes_bytes": 373100,
+        "proteins_path": "./data/refseq/proteins/GCF_002104995.1.json.gz",
+        "proteins_bytes": 694033,
+        "protein_faa_path": "./data/refseq/seqs/GCF_002104995.1.faa.gz",
+        "protein_faa_bytes": 2270585
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/104/995/GCF_002104995.1_Linpe1",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_002104995.1_Linpe1_assembly_report.txt",
+          "bytes": 23912,
+          "md5": "43335ae318280b8859f0c8ac83b49ad4",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/104/995/GCF_002104995.1_Linpe1/GCF_002104995.1_Linpe1_assembly_report.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_002104995.1_Linpe1_feature_table.txt.gz",
+          "bytes": 571586,
+          "md5": "e5c36bbe890c458aaab6a05301c21714",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/104/995/GCF_002104995.1_Linpe1/GCF_002104995.1_Linpe1_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_002104995.1_Linpe1_genomic.gff.gz",
+          "bytes": 1580352,
+          "md5": "4c231ca5d9fca1c8d52459dcc36ce312",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/104/995/GCF_002104995.1_Linpe1/GCF_002104995.1_Linpe1_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_002104995.1_Linpe1_protein.faa.gz",
+          "bytes": 2270585,
+          "md5": "b80559acc88db0ac1e218d3522b897c8",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/104/995/GCF_002104995.1_Linpe1/GCF_002104995.1_Linpe1_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_002104995.1_Linpe1_cds_from_genomic.fna.gz",
+          "bytes": 3864654,
+          "md5": "3579fea617b708175894d3f12025bfde",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/104/995/GCF_002104995.1_Linpe1/GCF_002104995.1_Linpe1_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_002104995.1_Linpe1_rna.fna.gz",
+          "bytes": 3853083,
+          "md5": "7059c651e38debcb1c61f51c7cfecb8b",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/104/995/GCF_002104995.1_Linpe1/GCF_002104995.1_Linpe1_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_002104995.1_Linpe1_gene_ontology.gaf.gz",
+          "bytes": 232123,
+          "md5": "e08345f4c15a29c98b0c86899ab8f2ff",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/104/995/GCF_002104995.1_Linpe1/GCF_002104995.1_Linpe1_gene_ontology.gaf.gz"
+        }
+      }
+    },
+    {
+      "refseq_accession": "GCF_025024155.1",
+      "paired_genbank_accession": "GCA_025024155.1",
+      "matched_genomes_tsv_accession": "GCA_025024155.1",
+      "matched_genomes_tsv_note": "exact",
+      "is_reference_genome": false,
+      "species": "Gamsiella multidivaricata",
+      "genus": "Gamsiella",
+      "phylum": "Mortierellomycota",
+      "class_name": "Mortierellomycetes",
+      "order": "Mortierellales",
+      "family": "Mortierellaceae",
+      "strain": "RSA 2152",
+      "organism_name": "Gamsiella multidivaricata",
+      "tax_id": 101098,
+      "assembly_name": "Mormul1",
+      "assembly_level": "Contig",
+      "refseq_category": "reference genome",
+      "release_date": "2022-09-07",
+      "bioproject": "PRJNA331667",
+      "total_bp": 37665308,
+      "scaffold_n50": 369630,
+      "annotation_name": "Annotation submitted by DOE Joint Genome Institute",
+      "annotation_provider": "DOE Joint Genome Institute",
+      "annotation_release_date": "2022-11-01",
+      "annotation_report_url": null,
+      "gene_count": 12419,
+      "biotypes": {
+        "protein_coding": 12215,
+        "tRNA": 178,
+        "tRNA_pseudogene": 26
+      },
+      "protein_count": 12220,
+      "protein_coding_genes": 12215,
+      "isoform_count": 5,
+      "named_protein_count": 4563,
+      "hypothetical_protein_count": 7657,
+      "effector_annotated_count": 1,
+      "genes_with_go": 7196,
+      "proteins_with_go": 7199,
+      "go_term_assignments": 30426,
+      "total_aa": 5504042,
+      "mean_protein_aa": 450.4,
+      "example_protein": {
+        "protein_acc": "XP_051412480.1",
+        "product": "Nep1-domain-containing protein",
+        "length_aa": 239,
+        "sha256": "c2adb6b79f9f3439ce9ae233e4375b381fafa7ecca611a63733d80653518b1ca"
+      },
+      "shards": {
+        "genes_path": "./data/refseq/genes/GCF_025024155.1.json.gz",
+        "genes_bytes": 503516,
+        "proteins_path": "./data/refseq/proteins/GCF_025024155.1.json.gz",
+        "proteins_bytes": 920616,
+        "protein_faa_path": "./data/refseq/seqs/GCF_025024155.1.faa.gz",
+        "protein_faa_bytes": 3515800
+      },
+      "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/024/155/GCF_025024155.1_Mormul1",
+      "ftp_files": {
+        "assembly_report.txt": {
+          "filename": "GCF_025024155.1_Mormul1_assembly_report.txt",
+          "bytes": 23851,
+          "md5": "64ccbbf12d8311436b3e01696e9ed359",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/024/155/GCF_025024155.1_Mormul1/GCF_025024155.1_Mormul1_assembly_report.txt"
+        },
+        "feature_table.txt.gz": {
+          "filename": "GCF_025024155.1_Mormul1_feature_table.txt.gz",
+          "bytes": 778792,
+          "md5": "fee75d3b945c65f828a79a2f0aebd8c2",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/024/155/GCF_025024155.1_Mormul1/GCF_025024155.1_Mormul1_feature_table.txt.gz"
+        },
+        "genomic.gff.gz": {
+          "filename": "GCF_025024155.1_Mormul1_genomic.gff.gz",
+          "bytes": 2509853,
+          "md5": "0effd6b64e4849e43638e875a7cdd7a0",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/024/155/GCF_025024155.1_Mormul1/GCF_025024155.1_Mormul1_genomic.gff.gz"
+        },
+        "protein.faa.gz": {
+          "filename": "GCF_025024155.1_Mormul1_protein.faa.gz",
+          "bytes": 3515800,
+          "md5": "c4014d4f0dd2573fc8ff06b5d8a689ff",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/024/155/GCF_025024155.1_Mormul1/GCF_025024155.1_Mormul1_protein.faa.gz"
+        },
+        "cds_from_genomic.fna.gz": {
+          "filename": "GCF_025024155.1_Mormul1_cds_from_genomic.fna.gz",
+          "bytes": 6057118,
+          "md5": "b19b89e42884d10312d98061f26b79c0",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/024/155/GCF_025024155.1_Mormul1/GCF_025024155.1_Mormul1_cds_from_genomic.fna.gz"
+        },
+        "rna.fna.gz": {
+          "filename": "GCF_025024155.1_Mormul1_rna.fna.gz",
+          "bytes": 6012346,
+          "md5": "205a24151e325ba2dcddd955edb13868",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/024/155/GCF_025024155.1_Mormul1/GCF_025024155.1_Mormul1_rna.fna.gz"
+        },
+        "gene_ontology.gaf.gz": {
+          "filename": "GCF_025024155.1_Mormul1_gene_ontology.gaf.gz",
+          "bytes": 292107,
+          "md5": "808e1b8b374ec3072b0dc6e5b01e7f50",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/024/155/GCF_025024155.1_Mormul1/GCF_025024155.1_Mormul1_gene_ontology.gaf.gz"
+        }
+      }
+    }
+  ]
+}

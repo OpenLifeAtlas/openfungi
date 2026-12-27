@@ -10,6 +10,7 @@ qc/*.log
 qc/downloads_failed.tsv
 mb_downloads/
 data/raw/
+data/refseq_raw/
 
 # OS / Python
 .DS_Store
