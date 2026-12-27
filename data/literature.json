@@ -1,0 +1,518 @@
+[
+  {
+    "id": "lit-001",
+    "title": "Life with 6000 Genes",
+    "authors": "Goffeau A, Barrell BG, Bussey H, Davis RW, Dujon B, et al.",
+    "year": 1996,
+    "journal": "Science",
+    "volume_pages": "274:546-567",
+    "doi": "10.1126/science.274.5287.546",
+    "species": [
+      "Saccharomyces cerevisiae"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000146045.2"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Reported the first complete eukaryotic nuclear genome sequence (~12.1 Mb across 16 chromosomes) for strain S288C.",
+    "updates_and_errata": [
+      {
+        "date": "2011-04",
+        "kind": "assembly_update",
+        "note": "Current NCBI/SGD reference release R64 (GCA_000146045.2 / GCF_000146045.2)."
+      }
+    ]
+  },
+  {
+    "id": "lit-002",
+    "title": "Genome evolution across 1,011 Saccharomyces cerevisiae isolates",
+    "authors": "Peter J, De Chiara M, Friedrich A, Yue J, Pflieger D, et al.",
+    "year": 2018,
+    "journal": "Nature",
+    "volume_pages": "556:339-344",
+    "doi": "10.1038/s41586-018-0030-5",
+    "species": [
+      "Saccharomyces cerevisiae"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000146045.2"
+    ],
+    "record_type": "pangenome",
+    "curation_status": "ai_extracted",
+    "summary": "Sequenced 1,011 natural and domesticated S. cerevisiae isolates, mapping species-wide SNPs, copy-number variation, ploidy, and pangenome gene content.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-003",
+    "title": "The genome sequence of Schizosaccharomyces pombe",
+    "authors": "Wood V, Gwilliam R, Rajandream M, Lyne M, Lyne R, et al.",
+    "year": 2002,
+    "journal": "Nature",
+    "volume_pages": "415:871-880",
+    "doi": "10.1038/nature724",
+    "species": [
+      "Schizosaccharomyces pombe"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000002945.3"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Finished the ~12.6 Mb fission yeast genome across three chromosomes, establishing the Taphrinomycotina reference model.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-004",
+    "title": "Genome sequence and gene compaction of the eukaryote parasite Encephalitozoon cuniculi",
+    "authors": "Katinka MD, Duprat S, Cornillot E, Méténier G, Thomarat F, et al.",
+    "year": 2001,
+    "journal": "Nature",
+    "volume_pages": "414:450-453",
+    "doi": "10.1038/35106579",
+    "species": [
+      "Encephalitozoon cuniculi"
+    ],
+    "phylum": "Microsporidia",
+    "assembly_accessions": [
+      "GCA_000091225.2"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Sequenced the ultra-compact ~2.5 Mb nuclear genome of E. cuniculi, illuminating extreme gene compaction and reductive evolution in Microsporidia.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-005",
+    "title": "The genome sequence of the filamentous fungus Neurospora crassa",
+    "authors": "Galagan JE, Calvo SE, Borkovich KA, Selker EU, Read ND, et al.",
+    "year": 2003,
+    "journal": "Nature",
+    "volume_pages": "422:859-868",
+    "doi": "10.1038/nature01554",
+    "species": [
+      "Neurospora crassa"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000182925.2"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Reported the ~41 Mb OR74A filamentous fungus reference genome and documented repeat-induced point mutation (RIP) signatures.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-006",
+    "title": "The diploid genome sequence of Candida albicans",
+    "authors": "Jones T, Federspiel NA, Chibana H, Dungan J, Kalman S, et al.",
+    "year": 2004,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume_pages": "101:7329-7334",
+    "doi": "10.1073/pnas.0401648101",
+    "species": [
+      "Candida albicans"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000182965.3"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Assembled the diploid genome of opportunistic human pathogen SC5314, cataloging heterozygosity and virulence gene families.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-007",
+    "title": "The genome sequence of the rice blast fungus Magnaporthe grisea",
+    "authors": "Dean RA, Talbot NJ, Ebbole DJ, Farman ML, Mitchell TK, et al.",
+    "year": 2005,
+    "journal": "Nature",
+    "volume_pages": "434:980-986",
+    "doi": "10.1038/nature03449",
+    "species": [
+      "Pyricularia oryzae"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000002495.2"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Sequenced rice blast strain 70-15 (published under Magnaporthe grisea), revealing expanded secreted proteins and secondary-metabolite clusters.",
+    "updates_and_errata": [
+      {
+        "date": "2011-10",
+        "kind": "taxonomy_update",
+        "note": "Indexed under Pyricularia oryzae (syn. Magnaporthe oryzae) in current NCBI Taxonomy."
+      }
+    ]
+  },
+  {
+    "id": "lit-008",
+    "title": "Sequencing of Aspergillus nidulans and comparative analysis with A. fumigatus and A. oryzae",
+    "authors": "Galagan JE, Calvo SE, Cuomo C, Ma L, Wortman JR, et al.",
+    "year": 2005,
+    "journal": "Nature",
+    "volume_pages": "438:1105-1115",
+    "doi": "10.1038/nature04341",
+    "species": [
+      "Aspergillus nidulans"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000011425.1"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Presented FGSC A4 and three-way comparative genomics across A. nidulans, A. fumigatus, and A. oryzae.",
+    "updates_and_errata": [
+      {
+        "date": "2009-09",
+        "kind": "assembly_update",
+        "note": "Linked NCBI reference chromosome assembly GCA_000011425.1 (FGSC A4) supersedes earlier draft scaffolds."
+      }
+    ]
+  },
+  {
+    "id": "lit-009",
+    "title": "Genomic sequence of the pathogenic and allergenic filamentous fungus Aspergillus fumigatus",
+    "authors": "Nierman WC, Pain A, Anderson MJ, Wortman JR, Kim HS, et al.",
+    "year": 2005,
+    "journal": "Nature",
+    "volume_pages": "438:1151-1156",
+    "doi": "10.1038/nature04332",
+    "species": [
+      "Aspergillus fumigatus"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000002655.1"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Sequenced clinical isolate Af293 (~29.4 Mb, 8 chromosomes), anchoring airborne aspergillosis genomics.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-010",
+    "title": "Aspergillus fumigatus pan-genome analysis identifies genetic variants associated with human infection",
+    "authors": "Barber AE, Sae-Ong T, Kang K, Seelbinder B, Li J, et al.",
+    "year": 2021,
+    "journal": "Nature Microbiology",
+    "volume_pages": "6:1526-1536",
+    "doi": "10.1038/s41564-021-00993-x",
+    "species": [
+      "Aspergillus fumigatus"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000002655.1"
+    ],
+    "record_type": "pangenome",
+    "curation_status": "ai_extracted",
+    "summary": "Constructed a 300-isolate A. fumigatus pan-genome revealing accessory gene dynamics and variants linked to human infection.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-011",
+    "title": "The Genome of the Basidiomycetous Yeast and Human Pathogen Cryptococcus neoformans",
+    "authors": "Loftus BJ, Fung E, Roncaglia P, Rowley D, Amedeo P, et al.",
+    "year": 2005,
+    "journal": "Science",
+    "volume_pages": "307:1321-1324",
+    "doi": "10.1126/science.1103773",
+    "species": [
+      "Cryptococcus neoformans"
+    ],
+    "phylum": "Basidiomycota",
+    "assembly_accessions": [
+      "GCA_000149245.3"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Sequenced the encapsulated basidiomycete yeast H99/JEC21 lineages (~19 Mb, 14 chromosomes) causing cryptococcal meningitis.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-012",
+    "title": "Insights from the genome of the biotrophic fungal plant pathogen Ustilago maydis",
+    "authors": "Kämper J, Kahmann R, Bölker M, Ma L, Brefort T, et al.",
+    "year": 2006,
+    "journal": "Nature",
+    "volume_pages": "444:97-101",
+    "doi": "10.1038/nature05248",
+    "species": [
+      "Mycosarcoma maydis"
+    ],
+    "phylum": "Basidiomycota",
+    "assembly_accessions": [
+      "GCA_000328475.2"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Revealed compact clustered secreted-effector loci in corn smut (published as Ustilago maydis; now Mycosarcoma maydis in NCBI Taxonomy).",
+    "updates_and_errata": [
+      {
+        "date": "2024-01",
+        "kind": "taxonomy_update",
+        "note": "NCBI Taxonomy places Ustilago maydis under Mycosarcoma maydis (taxid 5270)."
+      }
+    ]
+  },
+  {
+    "id": "lit-013",
+    "title": "The Fusarium graminearum Genome Reveals a Link Between Localized Polymorphism and Pathogen Specialization",
+    "authors": "Cuomo CA, Güldener U, Xu J, Trail F, Turgeon BG, et al.",
+    "year": 2007,
+    "journal": "Science",
+    "volume_pages": "317:1400-1402",
+    "doi": "10.1126/science.1143708",
+    "species": [
+      "Fusarium graminearum"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000240135.3"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Sequenced PH-1 (~36.5 Mb), linking high-polymorphism genomic regions to host adaptation and effector evolution.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-014",
+    "title": "The completed genome sequence of the pathogenic ascomycete fungus Fusarium graminearum",
+    "authors": "King R, Urban M, Hammond-Kosack MCU, Hassani-Pak K, Hammond-Kosack KE",
+    "year": 2015,
+    "journal": "BMC Genomics",
+    "volume_pages": "16:544",
+    "doi": "10.1186/s12864-015-1756-1",
+    "species": [
+      "Fusarium graminearum"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000240135.3"
+    ],
+    "record_type": "assembly_update",
+    "curation_status": "ai_extracted",
+    "summary": "Completed chromosome-scale PH-1 reference closing gaps and refining gene annotations.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-015",
+    "title": "Genomic Analysis of the Basal Lineage Fungus Rhizopus oryzae Reveals a Whole-Genome Duplication",
+    "authors": "Ma L, Ibrahim AS, Skory C, Grabherr MG, Burger G, et al.",
+    "year": 2009,
+    "journal": "PLoS Genetics",
+    "volume_pages": "5:e1000549",
+    "doi": "10.1371/journal.pgen.1000549",
+    "species": [
+      "Rhizopus delemar"
+    ],
+    "phylum": "Mucoromycota",
+    "assembly_accessions": [
+      "GCA_000149305.1"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Sequenced RA 99-880 (published as Rhizopus oryzae), demonstrating an ancestral whole-genome duplication in Mucorales.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-016",
+    "title": "Finished Genome of the Fungal Wheat Pathogen Mycosphaerella graminicola Reveals Dispensome Structure, Chromosome Plasticity, and Stealth Pathogenesis",
+    "authors": "Goodwin SB, Ben M'Barek S, Dhillon B, Wittenberg AHJ, Crane CF, et al.",
+    "year": 2011,
+    "journal": "PLoS Genetics",
+    "volume_pages": "7:e1002070",
+    "doi": "10.1371/journal.pgen.1002070",
+    "species": [
+      "Zymoseptoria tritici"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000219625.1"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Finished IPO323 (published as Mycosphaerella graminicola), defining 13 core and 8 dispensable accessory chromosomes.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-017",
+    "title": "A 19-isolate reference-quality global pangenome for the fungal wheat pathogen Zymoseptoria tritici",
+    "authors": "Badet T, Oggenfuss U, Abraham L, McDonald BA, Croll D",
+    "year": 2020,
+    "journal": "BMC Biology",
+    "volume_pages": "18:12",
+    "doi": "10.1186/s12915-020-0744-3",
+    "species": [
+      "Zymoseptoria tritici"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000219625.1"
+    ],
+    "record_type": "pangenome",
+    "curation_status": "ai_extracted",
+    "summary": "Assembled a 19-isolate reference-quality global pangenome quantifying core vs. accessory gene evolution in wheat blotch.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-018",
+    "title": "Obligate biotrophy features unraveled by the genomic analysis of rust fungi",
+    "authors": "Duplessis S, Cuomo CA, Lin Y, Aerts A, Tisserant E, et al.",
+    "year": 2011,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume_pages": "108:9166-9171",
+    "doi": "10.1073/pnas.1019315108",
+    "species": [
+      "Puccinia graminis"
+    ],
+    "phylum": "Basidiomycota",
+    "assembly_accessions": [
+      "GCA_000149925.1"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Compared cereal stem rust (P. graminis f. sp. tritici) and poplar rust, revealing hallmarks of obligate dikaryotic biotrophy.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-019",
+    "title": "Shared Signatures of Parasitism and Phylogenomics Unite Cryptomycota and Microsporidia",
+    "authors": "James TY, Pelin A, Bonen L, Ahrendt S, Sain D, et al.",
+    "year": 2013,
+    "journal": "Current Biology",
+    "volume_pages": "23:1548-1553",
+    "doi": "10.1016/j.cub.2013.06.057",
+    "species": [
+      "Rozella allomycis"
+    ],
+    "phylum": "Rozellomycota",
+    "assembly_accessions": [
+      "GCA_000442015.1"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Sequenced CSF55 (~11.9 Mb), uniting Cryptomycota/Rozellomycota and Microsporidia near the fungal root.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-020",
+    "title": "Genome of an arbuscular mycorrhizal fungus provides insight into the oldest plant symbiosis",
+    "authors": "Tisserant E, Malbreil M, Kuo A, Kohler A, Symeonidi A, et al.",
+    "year": 2013,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume_pages": "110:20117-20122",
+    "doi": "10.1073/pnas.1313452110",
+    "species": [
+      "Rhizophagus irregularis"
+    ],
+    "phylum": "Glomeromycota",
+    "assembly_accessions": [
+      "GCA_026210795.1"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "First genome of an arbuscular mycorrhizal fungus (DAOM-197198), illuminating the ancient plant-root symbiosis.",
+    "updates_and_errata": [
+      {
+        "date": "2022-11",
+        "kind": "assembly_update",
+        "note": "NCBI designates chromosome-scale DAOM-197198 assembly GCA_026210795.1 (GCF_026210795.1) as the current reference genome."
+      }
+    ]
+  },
+  {
+    "id": "lit-021",
+    "title": "Expansion of Signal Transduction Pathways in Fungi by Extensive Genome Duplication",
+    "authors": "Corrochano LM, Kuo A, Marcet-Houben M, Polaino S, Salamov A, et al.",
+    "year": 2016,
+    "journal": "Current Biology",
+    "volume_pages": "26:1577-1584",
+    "doi": "10.1016/j.cub.2016.04.038",
+    "species": [
+      "Phycomyces blakesleeanus"
+    ],
+    "phylum": "Mucoromycota",
+    "assembly_accessions": [
+      "GCA_001638985.2"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Sequenced NRRL 1555(-) and Mucor circinelloides, revealing extensive signal-transduction expansion via genome duplication.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-022",
+    "title": "A gapless genome sequence of the fungus Botrytis cinerea",
+    "authors": "Van Kan JAL, Stassen JHM, Mosbach A, Van Der Lee TAJ, Faino L, et al.",
+    "year": 2017,
+    "journal": "Molecular Plant Pathology",
+    "volume_pages": "18:75-89",
+    "doi": "10.1111/mpp.12384",
+    "species": [
+      "Botrytis cinerea"
+    ],
+    "phylum": "Ascomycota",
+    "assembly_accessions": [
+      "GCA_000143535.4"
+    ],
+    "record_type": "assembly_update",
+    "curation_status": "ai_extracted",
+    "summary": "Produced a gapless chromosome-level B05.10 assembly resolving centromeres and accessory chromosomes.",
+    "updates_and_errata": []
+  },
+  {
+    "id": "lit-023",
+    "title": "A Near-Complete Haplotype-Phased Genome of the Dikaryotic Wheat Stripe Rust Fungus Puccinia striiformis f. sp. tritici Reveals High Interhaplotype Diversity",
+    "authors": "Schwessinger B, Sperschneider J, Cuddy WS, Garnica DP, Miller ME, et al.",
+    "year": 2018,
+    "journal": "mBio",
+    "volume_pages": "9:e02275-17",
+    "doi": "10.1128/mbio.02275-17",
+    "species": [
+      "Puccinia striiformis"
+    ],
+    "phylum": "Basidiomycota",
+    "assembly_accessions": [
+      "GCA_021901695.1"
+    ],
+    "record_type": "reference_genome",
+    "curation_status": "ai_extracted",
+    "summary": "Demonstrated haplotype-phased assembly of dikaryotic wheat stripe rust, advancing phased rust genomics.",
+    "updates_and_errata": [
+      {
+        "date": "2022-02",
+        "kind": "assembly_update",
+        "note": "Paper sequenced isolate Pst-104E; linked accession GCA_021901695.1 (134E16A+17+33+) is the current NCBI-designated reference assembly."
+      }
+    ]
+  },
+  {
+    "id": "lit-024",
+    "title": "Complex history of the amphibian-killing chytrid fungus revealed with genome resequencing data",
+    "authors": "Rosenblum EB, James TY, Zamudio KR, Poorten TJ, Ilut D, et al.",
+    "year": 2013,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume_pages": "110:9385-9390",
+    "doi": "10.1073/pnas.1300130110",
+    "species": [
+      "Batrachochytrium dendrobatidis"
+    ],
+    "phylum": "Chytridiomycota",
+    "assembly_accessions": [
+      "GCA_000203795.2"
+    ],
+    "record_type": "comparative_genomics",
+    "curation_status": "ai_extracted",
+    "summary": "Resequenced global amphibian chytrid isolates revealing complex recombination history and loss-of-heterozygosity dynamics.",
+    "updates_and_errata": []
+  }
+]

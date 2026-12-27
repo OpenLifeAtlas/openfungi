@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenFungi — Fungi Biology, Evolution &amp; Genome Atlas</title>
+  <meta name="description" content="Tier 1 OpenLifeAtlas portal introducing Kingdom Fungi (Amorphea / Opisthokonta / Holomycota) paired with public NCBI Datasets INSDC/RefSeq genome assemblies, RefFungiGenomes, and a peer-reviewed living literature index.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B1814'/%3E%3Cpath d='M8 17c0-5 3.6-8.5 8-8.5s8 3.5 8 8.5H8z' fill='none' stroke='%23F6F2EA' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M16 17v8M13.5 25h5' fill='none' stroke='%23F6F2EA' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <button type="button" class="brand-link" id="brand-home">
+          <svg class="brand-mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+            <rect width="32" height="32" fill="#1B1814"></rect>
+            <path d="M7.5 17.2c0-5.1 3.8-8.7 8.5-8.7s8.5 3.6 8.5 8.7H7.5z" fill="none" stroke="#F6F2EA" stroke-width="1.8" stroke-linejoin="round"></path>
+            <path d="M16 17.2v7.8M13 25h6" fill="none" stroke="#F6F2EA" stroke-width="1.8" stroke-linecap="round"></path>
+          </svg>
+          <span class="brand-wordmark">OpenFungi</span>
+        </button>
+        <a class="brand-parent" href="https://github.com/OpenLifeAtlas" target="_blank" rel="noopener noreferrer">OpenLifeAtlas / Amorphea / Holomycota</a>
+      </div>
+
+      <nav class="primary-nav" role="tablist" aria-label="Portal sections">
+        <button type="button" role="tab" class="nav-tab" id="nav-overview" aria-selected="true" aria-controls="view-overview" data-view="overview">
+          <span>Overview</span>
+        </button>
+        <button type="button" role="tab" class="nav-tab" id="nav-genomes" aria-selected="false" aria-controls="view-genomes" data-view="genomes" tabindex="-1">
+          <span>Genomes</span>
+          <span class="nav-count" id="nav-count-genomes">—</span>
+        </button>
+        <button type="button" role="tab" class="nav-tab" id="nav-lit" aria-selected="false" aria-controls="view-lit" data-view="lit" tabindex="-1">
+          <span>Literature</span>
+          <span class="nav-count" id="nav-count-lit">—</span>
+        </button>
+        <button type="button" role="tab" class="nav-tab" id="nav-tree" aria-selected="false" aria-controls="view-tree" data-view="tree" tabindex="-1">
+          <span>Clade tree</span>
+          <span class="nav-count" id="nav-count-tree">—</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-content" tabindex="-1">
+    <div id="load-error" class="container load-error" style="margin-top:18px;" role="alert" hidden></div>
+
+    <!-- ===================================================================
+         VIEW 1: OVERVIEW
+         =================================================================== -->
+    <div id="view-overview" role="tabpanel" aria-labelledby="nav-overview">
+      <section class="hero-band" aria-label="Introduction">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title">Yeasts, molds, mushrooms, and their genomes.</h1>
+            <p class="hero-lead">
+              <strong>Fungi</strong> (<a class="mono-id" href="https://www.wikidata.org/wiki/Q764" target="_blank" rel="noopener noreferrer">Q764</a>) form one of Earth’s major eukaryotic kingdoms — closer to animals than to plants or oomycetes — spanning baker’s yeast, rusts, smuts, molds, chytrids, microsporidia, and arbuscular mycorrhizal symbionts.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn--primary" id="hero-open-species">Explore species atlas</button>
+              <button type="button" class="btn btn--secondary" id="hero-open-ref">RefFungiGenomes</button>
+            </div>
+            <div class="hero-figures" aria-label="Dataset summary">
+              <div class="hero-fig">
+                <span class="hero-fig-num" id="ov-assemblies">—</span>
+                <span class="hero-fig-label">NCBI assemblies</span>
+              </div>
+              <div class="hero-fig">
+                <span class="hero-fig-num" id="ov-species">—</span>
+                <span class="hero-fig-label">Species-level taxa</span>
+              </div>
+              <div class="hero-fig">
+                <span class="hero-fig-num" id="ov-complete">—</span>
+                <span class="hero-fig-label">Complete genomes</span>
+              </div>
+              <div class="hero-fig">
+                <span class="hero-fig-num" id="ov-type-sp">—</span>
+                <span class="hero-fig-label">Type-material species</span>
+              </div>
+            </div>
+          </div>
+
+          <figure class="plate-figure">
+            <div class="plate-frame">
+              <img class="plate-img plate-img--blend" src="./assets/images/bulliard_agaricus.jpg" width="1170" height="1600" alt="Historical hand-coloured lithograph by Pierre Bulliard showing morphological variation of Agaricus dryophilus fruiting bodies">
+            </div>
+            <figcaption class="plate-caption">
+              Plate I. <em>Agaricus dryophilus</em> (Basidiomycota) illustrating fruiting-body variation. Pierre Bulliard, <em>Champignons de la France</em>, Pl. 434 (1793), public domain (<a href="https://commons.wikimedia.org/wiki/File:Bulliard_-_Champignons_2,_pl._434_-_Agaricus_dryophilus.jpg" target="_blank" rel="noopener noreferrer">Commons</a>).
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="band band--paper-2" aria-label="Catalog highlights">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">What the live NCBI snapshot shows</h2>
+            <p class="section-intro">Every public fungal assembly from NCBI Datasets (<code>taxon 4751</code>, INSDC <code>GCA_</code>/<code>GCF_</code> only) indexed with taxonomy rollups and sharded browser access — zero 30 MB monolithic JSON downloads.</p>
+          </div>
+          <div class="highlights-grid">
+            <article class="highlight-cell">
+              <span class="highlight-num" id="hl-total">—</span>
+              <h3>Deduplicated NCBI catalog</h3>
+              <p id="hl-total-desc">Public nuclear genome assemblies across Ascomycota, Basidiomycota, Mucoromycota, and early-diverging phyla, with paired RefSeq metadata merged onto canonical INSDC rows.</p>
+              <button type="button" class="highlight-action" data-jump="all">Browse sharded catalog</button>
+            </article>
+            <article class="highlight-cell">
+              <span class="highlight-num" id="hl-complete">—</span>
+              <h3>Wave 1 QC target</h3>
+              <p id="hl-complete-desc">Complete Genome assemblies plus <code>RefFungiGenomes</code> anchor Wave 1 <code>compleasm</code> benchmarking before scaling further.</p>
+              <button type="button" class="highlight-action" data-jump="complete">Filter Complete Genomes</button>
+            </article>
+            <article class="highlight-cell">
+              <span class="highlight-num" id="hl-ann">—</span>
+              <h3>Annotation &amp; type coverage</h3>
+              <p id="hl-ann-desc">Protein-coding gene models and type-material vouchers remain uneven across fungal clades.</p>
+              <button type="button" class="highlight-action" data-jump="type">Filter type-material species</button>
+            </article>
+            <article class="highlight-cell">
+              <span class="highlight-num" id="hl-ref">—</span>
+              <h3>Multi-phylum reference core</h3>
+              <p id="hl-ref-desc">Curated gold-standard fungal models spanning major phyla — plant, animal, industrial, and early-diverging lineages.</p>
+              <button type="button" class="highlight-action" data-jump="ref">Open RefFungiGenomes</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" aria-label="Fungal biology">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">True fungi — neither plants nor oomycetes</h2>
+            <p class="section-intro">For centuries mushrooms, molds, rusts, and water molds were grouped with botany. Cell walls, storage polymers, flagella, and phylogenomics place Fungi squarely inside Opisthokonta alongside animals.</p>
+          </div>
+
+          <div class="split-grid">
+            <div>
+              <div class="prose">
+                <p>
+                  Fungi drive global carbon cycling as decomposers, sustain terrestrial ecosystems through mycorrhizal and lichen symbioses, anchor food and biotechnology fermentation (<em>Saccharomyces</em>, <em>Aspergillus</em>, <em>Penicillium</em>), and include devastating pathogens of crops (<em>Magnaporthe</em>, <em>Puccinia</em>, <em>Fusarium</em>, <em>Botrytis</em>, <em>Zymoseptoria</em>, <em>Ustilago</em>), amphibians (<em>Batrachochytrium</em>), and humans (<em>Candida</em>, <em>Cryptococcus</em>, <em>Aspergillus fumigatus</em>).
+                </p>
+                <p>
+                  Unlike land plants, fungi lack plastids and absorb nutrients externally (<strong>osmotrophy</strong>). Unlike oomycetes (Stramenopiles, TSAR), their cell walls are reinforced with <strong>chitin</strong> and β-glucans rather than cellulose, they store carbon as <strong>glycogen</strong>, vegetative hyphae are commonly <strong>haploid or dikaryotic</strong> rather than diploid, and flagellated early-diverging lineages (chytrids, blastoclads) swim with a <strong>single posterior whiplash flagellum</strong> — the signature of Opisthokonta.
+                </p>
+              </div>
+
+              <div class="compare-wrap">
+                <table class="compare-table" aria-label="Comparison of true fungi, oomycetes, land plants, and animals">
+                  <thead>
+                    <tr>
+                      <th scope="col">Trait</th>
+                      <th scope="col">True fungi</th>
+                      <th scope="col">Oomycetes</th>
+                      <th scope="col">Land plants</th>
+                      <th scope="col">Animals</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Supergroup</th>
+                      <td class="col-focus">Amorphea (Holomycota)</td>
+                      <td>TSAR (Stramenopiles)</td>
+                      <td>Archaeplastida</td>
+                      <td>Amorphea (Holozoa)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Cell wall</th>
+                      <td class="col-focus">Chitin &amp; β-glucans</td>
+                      <td>Cellulose &amp; β-glucans</td>
+                      <td>Cellulose &amp; pectin</td>
+                      <td>Absent (ECM collagen)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Vegetative ploidy</th>
+                      <td class="col-focus">Haploid or dikaryotic*</td>
+                      <td>Typically diploid</td>
+                      <td>Diploid sporophyte</td>
+                      <td>Diploid</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Motile cells</th>
+                      <td class="col-focus">None (chytrids: 1 posterior)</td>
+                      <td>Biflagellate (tinsel + whiplash)</td>
+                      <td>None in angiosperms</td>
+                      <td>1 posterior (sperm)</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Carbon storage</th>
+                      <td class="col-focus">Glycogen</td>
+                      <td>Mycolaminarin</td>
+                      <td>Starch</td>
+                      <td>Glycogen</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Nutrition</th>
+                      <td class="col-focus">Absorptive osmotrophy</td>
+                      <td>Absorptive osmotrophy</td>
+                      <td>Oxygenic photosynthesis</td>
+                      <td>Ingestive heterotrophy</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p style="margin-top:8px;font-size:0.78rem;color:var(--color-muted);">*Yeasts and select lineages (e.g., <em>Candida albicans</em>, <em>Saccharomyces</em>) frequently maintain diploid or polyploid vegetative states.</p>
+            </div>
+
+            <figure class="plate-figure">
+              <div class="plate-frame plate-frame--alt">
+                <img class="plate-img" src="./assets/images/dodel_port_puccinia.jpg" width="1280" height="1727" alt="Historical botanical wall chart of Puccinia graminis by Arnold and Carolina Dodel-Port showing cereal stem rust uredinia, teliospores, and barberry aecia">
+              </div>
+              <figcaption class="plate-caption">
+                Plate II. <em>Puccinia graminis</em> (cereal stem rust) — heteroecious life cycle showing barberry aecia (Fig. 3), wheat uredinium (Fig. 6), and two-celled teliospores (Figs. 1, 8). Dodel-Port, after de Bary &amp; Tulasne (1878), public domain (<a href="https://commons.wikimedia.org/wiki/File:Dodel-Port_Atlas_Puccinia_graminis_(De_Bary)_XV.jpg" target="_blank" rel="noopener noreferrer">Commons</a>).
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="plate-pair">
+            <figure class="plate-figure">
+              <div class="plate-frame">
+                <img class="plate-img plate-img--blend" src="./assets/images/eb1911_eurotium.jpg" width="703" height="749" alt="Encyclopaedia Britannica 1911 engraving of Aspergillus / Eurotium repens showing conidiophore, coiled ascogonium, cleistothecium, and ascus with eight ascospores">
+              </div>
+              <figcaption class="plate-caption">
+                Plate III. <em>Eurotium repens</em> (<em>Aspergillus</em>; Ascomycota) — asexual conidiophore (A), coiled ascogonium (B–C), cleistothecium (D–F), and eight-spored ascus (G). EB 1911 after de Bary, public domain (<a href="https://commons.wikimedia.org/wiki/File:EB1911_Fungi_-_development_of_Eurotium_repens.jpg" target="_blank" rel="noopener noreferrer">Commons</a>).
+              </figcaption>
+            </figure>
+
+            <figure class="plate-figure">
+              <div class="plate-frame">
+                <img class="plate-img plate-img--blend" src="./assets/images/eb1911_puccinia.jpg" width="675" height="870" alt="Encyclopaedia Britannica 1911 engraving of Puccinia graminis showing teliospores, barberry aecia with spermogonia, and urediniospores">
+              </div>
+              <figcaption class="plate-caption">
+                Plate IV. <em>Puccinia graminis</em> (Basidiomycota) — teliospores (A), barberry cross-section with aecia and spermogonia (B), and urediniospores/teliospores (C). EB 1911 after de Bary &amp; Sachs, public domain (<a href="https://commons.wikimedia.org/wiki/File:EB1911_Fungi_-_Puccinia_graminis.jpg" target="_blank" rel="noopener noreferrer">Commons</a>).
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--paper-2" aria-label="Evolution inside Amorphea and Holomycota">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Evolution inside Amorphea</h2>
+            <p class="section-intro">In the OpenLifeAtlas consensus tree, Fungi sit inside Holomycota within Opisthokonta — sharing a unicellular opisthokont ancestor with animals, far removed from plants and convergent oomycetes.</p>
+          </div>
+
+            <p class="cladogram-scroll-hint">Scroll sideways to view full tree →</p>
+            <div class="cladogram-wrap" role="region" aria-label="Simplified eukaryotic cladogram placing Fungi under Amorphea, Obazoa, Opisthokonta, and Holomycota">
+            <svg class="cladogram-svg" viewBox="0 0 1000 406" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Phylogenomic cladogram showing Eukaryota splitting into Diphoda (Archaeplastida, TSAR including Oomycota) and Opimoda/Podiata/Amorphea (Amoebozoa, Obazoa, Opisthokonta splitting into Holozoa/Animalia and Holomycota/Fungi)">
+              <style>
+                .cg-line { fill: none; stroke: #8e8373; stroke-width: 1.5; }
+                .cg-fun { fill: none; stroke: #1d4a96; stroke-width: 2.2; }
+                .cg-lbl { font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 13px; fill: #38332c; }
+                .cg-lbl-strong { font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 13px; font-weight: 600; fill: #1b1814; }
+                .cg-lbl-fun { font-family: "Bodoni Moda", Georgia, serif; font-size: 20px; font-weight: 500; fill: #1d4a96; }
+                .cg-lbl-muted { font-family: "IBM Plex Mono", monospace; font-size: 11px; fill: #5d554a; }
+                .cg-node { fill: #f6f2ea; stroke: #8e8373; stroke-width: 1.5; }
+                .cg-node-fun { fill: #1d4a96; stroke: #1d4a96; stroke-width: 1.5; }
+              </style>
+              <!-- Root Eukaryota -->
+              <line class="cg-line" x1="10" y1="185" x2="78" y2="185"></line>
+              <text class="cg-lbl-strong" x="8" y="172">Eukaryota</text>
+
+              <!-- Diphoda (outgroups) -->
+              <path class="cg-line" d="M78,185 L78,64 L182,64"></path>
+              <text class="cg-lbl-muted" x="88" y="54">Diphoda</text>
+              <path class="cg-line" d="M182,64 L182,36 L264,36"></path>
+              <text class="cg-lbl" x="274" y="40">Archaeplastida (land plants — OpenPlantNLR hosts)</text>
+              <path class="cg-line" d="M182,64 L182,88 L264,88"></path>
+              <text class="cg-lbl" x="274" y="92">TSAR / Stramenopiles (oomycetes — OpenOomycetes)</text>
+
+              <!-- Opimoda -> Podiata -> Amorphea -->
+              <path class="cg-fun" d="M78,185 L78,226 L216,226"></path>
+              <text class="cg-lbl-muted" x="88" y="216" style="fill:#1d4a96;font-weight:500;">Opimoda · Podiata</text>
+              <text class="cg-lbl-muted" x="88" y="244" style="fill:#1d4a96;font-weight:500;">Amorphea</text>
+
+              <!-- Amoebozoa -->
+              <path class="cg-line" d="M216,226 L216,144 L318,144"></path>
+              <text class="cg-lbl" x="328" y="148">Amoebozoa (Dictyostelium, Lobosa)</text>
+
+              <!-- Obazoa -> Opisthokonta -->
+              <path class="cg-fun" d="M216,226 L216,246 L388,246"></path>
+              <text class="cg-lbl-muted" x="226" y="266" style="fill:#1d4a96;font-weight:500;">Obazoa · Opisthokonta</text>
+
+              <!-- Holozoa -->
+              <path class="cg-line" d="M388,246 L388,192 L456,192"></path>
+              <text class="cg-lbl-muted" x="398" y="184">Holozoa</text>
+              <text class="cg-lbl" x="466" y="196">Animalia / Metazoa &amp; choanoflagellates</text>
+
+              <!-- Holomycota -->
+              <path class="cg-fun" d="M388,246 L388,294 L468,294"></path>
+              <text class="cg-lbl-muted" x="398" y="314" style="fill:#1d4a96;font-weight:500;">Holomycota</text>
+
+              <!-- Cristidiscoidea -->
+              <path class="cg-line" d="M468,294 L468,242 L532,242"></path>
+              <text class="cg-lbl" x="542" y="246">Cristidiscoidea (nucleariids)</text>
+
+              <!-- Fungi -->
+              <path class="cg-fun" d="M468,294 L468,308 L516,308"></path>
+              <circle class="cg-node" cx="78" cy="185" r="3.5"></circle>
+              <circle class="cg-node-fun" cx="216" cy="226" r="3.5"></circle>
+              <circle class="cg-node-fun" cx="388" cy="246" r="3.5"></circle>
+              <circle class="cg-node-fun" cx="468" cy="294" r="3.5"></circle>
+              <circle class="cg-node-fun" cx="516" cy="308" r="4.5"></circle>
+              <text class="cg-lbl-fun" x="528" y="314">Fungi</text>
+              <text class="cg-lbl-muted" id="cg-fungi-stats" x="592" y="313">Q764 · taxid:4751</text>
+              <line class="cg-fun" x1="528" y1="323" x2="978" y2="323" style="stroke-width:1;opacity:0.45;"></line>
+              <text class="cg-lbl-muted" x="528" y="341">Ascomycota · Basidiomycota · Mucoromycota · Glomeromycota</text>
+              <text class="cg-lbl-muted" x="528" y="358">Kickxellomycota · Mortierellomycota · Zoopagomycota</text>
+              <text class="cg-lbl-muted" x="528" y="375">Entomophthoromycota · Chytridiomycota · Blastocladiomycota</text>
+              <text class="cg-lbl-muted" x="528" y="392">Neocallimastigomycota · Microsporidia · Rozellomycota (+6 &amp; unplaced)</text>
+            </svg>
+            <p class="cladogram-note">Schematic display topology aligned with <code>OpenLifeAtlas/tree.json</code> (branch lengths are not to scale). Open the interactive <button type="button" class="highlight-action" style="margin:0;" data-open-view="tree">Clade tree</button> to inspect live phylum, class, and order counts.</p>
+          </div>
+
+          <div class="haeckel-grid">
+            <div class="prose">
+              <p>
+                <strong>Extreme genome-size span.</strong> Fungal nuclear genomes span more than two orders of magnitude — from ultra-compact obligate intracellular <em>Microsporidia</em> (<em>Encephalitozoon cuniculi</em>, ~2.5 Mb) and budding yeasts (<em>Saccharomyces cerevisiae</em>, ~12 Mb) to repeat-inflated rust fungi (<em>Puccinia</em>) and entomophthoralean insect pathogens (<em>Entomophthora muscae</em>, &gt;1 Gb).
+              </p>
+              <p>
+                <strong>Repeated transitions in lifestyle.</strong> Multicellular fruiting bodies, filamentous osmotrophy, yeast forms, dimorphism, obligate biotrophy, and lichenization evolved multiple times independently across fungal phyla — making phylum-balanced references essential for benchmarking genome completeness tools.
+              </p>
+              <p>
+                <strong>Plant-pathogen bridges without overreach.</strong> Outgoing Tier 2 links to <strong>OpenEffectors</strong> and <strong>OpenPlantNLR</strong> appear selectively on plant-pathogenic fungi (such as <em>Magnaporthe oryzae</em>, <em>Botrytis cinerea</em>, <em>Zymoseptoria tritici</em>, <em>Fusarium graminearum</em>, <em>Ustilago maydis</em>, and <em>Puccinia</em> rusts) — never forced onto yeasts, saprotrophs, or animal pathogens.
+              </p>
+            </div>
+
+            <div class="haeckel-plates">
+              <figure class="plate-figure">
+                <div class="plate-frame">
+                  <img class="plate-img" src="./assets/images/haeckel_ascomycetes.jpg" width="1280" height="1789" alt="Ernst Haeckel Kunstformen der Natur plate showing Ascomycetes cleistothecia, perithecia, and asci">
+                </div>
+                <figcaption class="plate-caption">
+                  Plate V. <em>Ascomycetes</em> — cleistothecia, perithecia, and asci. Ernst Haeckel, <em>Kunstformen der Natur</em> (1904), public domain (<a href="https://commons.wikimedia.org/wiki/File:Haeckel_Ascomycetes.jpg" target="_blank" rel="noopener noreferrer">Commons</a>).
+                </figcaption>
+              </figure>
+
+              <figure class="plate-figure">
+                <div class="plate-frame">
+                  <img class="plate-img" src="./assets/images/haeckel_basimycetes.jpg" width="1280" height="1815" alt="Ernst Haeckel Kunstformen der Natur plate showing Basimycetes fruiting bodies including Phallus, Dictyophora, Clathrus, and Geastrum">
+                </div>
+                <figcaption class="plate-caption">
+                  Plate VI. <em>Basimycetes</em> — stinkhorns, lattice fungi, earthstars, and inkcaps. Ernst Haeckel, <em>Kunstformen der Natur</em> (1904), public domain (<a href="https://commons.wikimedia.org/wiki/File:Haeckel_Basimycetes.jpg" target="_blank" rel="noopener noreferrer">Commons</a>).
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" aria-label="Fungal phyla in the catalog">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Fungal phyla, sharded for speed</h2>
+            <p class="section-intro">Select any phylum to jump directly into <strong>Genomes → All NCBI Assemblies</strong> and lazy-load only that clade’s JSON shard.</p>
+          </div>
+
+          <div class="phyla-grid" id="phyla-grid"></div>
+
+          <div class="field-strip">
+            <figure class="plate-figure">
+              <div class="plate-frame">
+                <img class="plate-img" src="./assets/images/haeckel_lichenes.jpg" width="1280" height="1784" alt="Ernst Haeckel Kunstformen der Natur plate showing Lichenes fungal-algal symbioses">
+              </div>
+              <figcaption class="plate-caption">
+                Plate VII. <em>Lichenes</em> — symbiotic fungi paired with photosynthetic algae or cyanobacteria. Ernst Haeckel (1904), public domain (<a href="https://commons.wikimedia.org/wiki/File:Haeckel_Lichenes.jpg" target="_blank" rel="noopener noreferrer">Commons</a>).
+              </figcaption>
+            </figure>
+
+            <figure class="plate-figure">
+              <div class="plate-frame">
+                <img class="plate-img plate-img--blend" src="./assets/images/claviceps_koehler.jpg" width="455" height="593" alt="Franz Eugen Köhler plate of Claviceps purpurea ergot sclerotia on rye, stromata, perithecia, and filamentous ascospores">
+              </div>
+              <figcaption class="plate-caption">
+                Plate VIII. <em>Claviceps purpurea</em> (ergot of rye) — sclerotia, stalked stromata, perithecia, and asci. Köhler’s <em>Medizinal-Pflanzen</em> (1897), public domain (<a href="https://commons.wikimedia.org/wiki/File:Claviceps_purpurea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-185.jpg" target="_blank" rel="noopener noreferrer">Commons</a>).
+              </figcaption>
+            </figure>
+
+            <figure class="plate-figure">
+              <div class="plate-frame">
+                <img class="plate-img plate-img--blend" src="./assets/images/sowerby_puccinia.jpg" width="1080" height="1780" alt="James Sowerby 1797 watercolour illustration of wheat stem rust caused by Puccinia graminis">
+              </div>
+              <figcaption class="plate-caption">
+                Plate IX. Stem rust (<em>Uredo frumenti</em> / <em>Puccinia graminis</em>) on wheat. James Sowerby, <em>English Fungi</em> (1797), public domain (<a href="https://commons.wikimedia.org/wiki/File:Coloured_Figures_of_English_Fungi_or_Mushrooms_-_t._140.png" target="_blank" rel="noopener noreferrer">Commons</a>).
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--ink" aria-label="Two-pillar living-evidence model">
+        <div class="container ink-grid">
+          <div>
+            <h2 class="section-title" style="margin-bottom:16px;">Open, federated, two-pillar evidence</h2>
+            <div class="prose">
+              <p>
+                OpenFungi serves as the Tier 1 Fungi genome portal inside <strong>OpenLifeAtlas</strong>, reusing the <strong>Specimen</strong> architecture from <a href="https://openlifeatlas.github.io/openoomycetes/" target="_blank" rel="noopener noreferrer">OpenOomycetes</a>. It adopts a strict <strong>two-pillar living-evidence model</strong>: curated gold-standard reference genomes plus peer-reviewed genome literature — deliberately excluding preprint radar feeds in v0.1.
+              </p>
+              <p>
+                All v0.1 records derive solely from public <strong>NCBI Datasets</strong> INSDC/RefSeq assemblies (<code>taxon 4751</code>, <code>GCA_</code>/<code>GCF_</code>). External archives (e.g., MycoCosm, Zenodo, GWH) are deferred until post-v0.1 releases.
+              </p>
+            </div>
+            <div class="hero-actions" style="margin-top:26px;margin-bottom:0;">
+              <button type="button" class="btn btn--invert" data-open-view="genomes">Open Genomes atlas</button>
+              <a class="btn btn--invert-outline" href="./manifest.json" target="_blank" rel="noopener">Inspect manifest.json</a>
+            </div>
+          </div>
+
+          <div class="pillar-list">
+            <div class="pillar-row">
+              <div>
+                <button type="button" class="pillar-row-title" data-jump="ref">RefFungiGenomes</button>
+                <span class="pillar-row-desc">Validated multi-phylum reference core anchoring fungal genomics &amp; pilot QC</span>
+              </div>
+              <span class="pillar-row-num" id="ink-count-ref">—</span>
+            </div>
+            <div class="pillar-row">
+              <div>
+                <button type="button" class="pillar-row-title" data-jump="all">All NCBI Assemblies</button>
+                <span class="pillar-row-desc">Sharded full catalog (<code>data/shards/*.json</code>) &amp; downloadable <code>.tsv.gz</code></span>
+              </div>
+              <span class="pillar-row-num" id="ink-count-all">—</span>
+            </div>
+            <div class="pillar-row">
+              <div>
+                <button type="button" class="pillar-row-title" data-open-view="lit">FungiGenomeIndex</button>
+                <span class="pillar-row-desc">Peer-reviewed landmark genome &amp; pangenome papers with errata notes</span>
+              </div>
+              <span class="pillar-row-num" id="ink-count-lit">—</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" style="padding-block:28px 36px;" aria-label="Image provenance and public-domain credits">
+        <div class="container">
+          <h3 style="font-family:var(--font-body);font-size:0.86rem;font-weight:600;color:var(--color-ink);margin-bottom:4px;">Public-domain mycological plate credits</h3>
+          <p style="font-size:0.8rem;color:var(--color-muted);">All historical plates are hosted locally from Wikimedia Commons under public-domain dedications (<a href="./assets/images/CREDITS.json" target="_blank" rel="noopener">CREDITS.json</a>).</p>
+          <ul class="credits-list" id="credits-list"></ul>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================================
+         VIEW 2: GENOMES (RefFungiGenomes | Species/Ref | All NCBI Sharded)
+         =================================================================== -->
+    <div id="view-genomes" class="container workspace-wrap" role="tabpanel" aria-labelledby="nav-genomes" hidden>
+      <div class="workspace-head">
+        <div>
+          <h1 class="workspace-title">Fungi genomes</h1>
+          <p class="workspace-sub">Gold-standard <code>RefFungiGenomes</code>, one best representative per species inside the compact default bundle, and lazy-loaded phylum/class shards covering the entire NCBI Fungi catalog.</p>
+        </div>
+        <div class="subview-toggle" role="group" aria-label="Genome dataset view">
+          <button type="button" class="subview-btn" id="sub-ref" aria-pressed="true">
+            <span>RefFungiGenomes</span>
+            <span class="nav-count" id="count-sub-ref">—</span>
+          </button>
+          <button type="button" class="subview-btn" id="sub-species" aria-pressed="false">
+            <span>Species / Reference</span>
+            <span class="nav-count" id="count-sub-species">—</span>
+          </button>
+          <button type="button" class="subview-btn" id="sub-all" aria-pressed="false">
+            <span>All NCBI Assemblies</span>
+            <span class="nav-count" id="count-sub-all">—</span>
+          </button>
+        </div>
+      </div>
+
+      <section class="search-section" aria-label="Search genomes">
+        <div class="search-row">
+          <label class="sr-only" for="global-search">Search species, genus, order, phylum, accession, BioProject, QID, or taxid</label>
+          <div class="search-field">
+            <svg class="search-icon" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+              <circle cx="9" cy="9" r="5.8" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+              <path d="M13.5 13.5L17.2 17.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+            </svg>
+            <input id="global-search" class="search-input" type="search" placeholder="Search species, genus, order, GCA_/GCF_ accession, BioProject, QID, taxid..." autocomplete="off" spellcheck="false">
+            <button type="button" id="search-clear" class="search-clear" hidden>Clear</button>
+            <kbd class="search-kbd" id="search-kbd" aria-hidden="true">/</kbd>
+          </div>
+          <button type="button" id="reset-filters" class="btn btn--secondary btn--sm" hidden>Reset filters</button>
+          <a class="btn btn--secondary btn--sm" href="./data/openfungi_catalog.tsv.gz" download="openfungi_catalog.tsv.gz">Full TSV (.gz)</a>
+        </div>
+        <div class="quick-examples">
+          <span>Try:</span>
+          <button type="button" class="example-chip italic" data-query="Saccharomyces cerevisiae">Saccharomyces cerevisiae</button>
+          <button type="button" class="example-chip italic" data-query="Magnaporthe oryzae">Magnaporthe oryzae</button>
+          <button type="button" class="example-chip italic" data-query="Batrachochytrium dendrobatidis">Batrachochytrium dendrobatidis</button>
+          <button type="button" class="example-chip italic" data-query="Encephalitozoon cuniculi">Encephalitozoon cuniculi</button>
+          <button type="button" class="example-chip" data-query="OpenPlantNLR">OpenPlantNLR</button>
+        </div>
+        <p class="active-param-banner" id="active-param-banner" hidden></p>
+      </section>
+
+      <div class="shard-bar" id="shard-bar" hidden>
+        <div id="shard-status">Select a phylum or shard to lazy-load all NCBI assemblies for that clade.</div>
+        <div class="shard-bar-actions">
+          <label class="select-wrap" for="shard-select">
+            <span>Shard</span>
+            <select id="shard-select" class="filter-select"></select>
+          </label>
+          <button type="button" class="btn btn--secondary btn--sm" id="load-shard-btn">Load shard</button>
+          <button type="button" class="btn btn--primary btn--sm" id="load-all-shards-btn">Load all shards</button>
+        </div>
+      </div>
+
+      <div class="filter-toolbar" id="filter-toolbar" aria-label="Facet filters">
+        <div class="filter-group" id="phylum-filters" aria-label="Filter by fungal phylum"></div>
+        <div class="filter-right">
+          <label class="select-wrap" for="status-filter" id="status-filter-wrap">
+            <span>Curation</span>
+            <select id="status-filter" class="filter-select">
+              <option value="all">All statuses</option>
+              <option value="human_verified">Human-verified</option>
+              <option value="ai_extracted">AI-extracted</option>
+            </select>
+          </label>
+          <label class="select-wrap" for="level-filter" id="level-filter-wrap" hidden>
+            <span>Level</span>
+            <select id="level-filter" class="filter-select"></select>
+          </label>
+          <label class="select-wrap" for="sort-select" id="sort-select-wrap" hidden>
+            <span>Sort</span>
+            <select id="sort-select" class="filter-select">
+              <option value="default">Default order</option>
+              <option value="n50_desc">Highest N50</option>
+              <option value="size_desc">Largest (Mb)</option>
+              <option value="size_asc">Smallest (Mb)</option>
+              <option value="date_desc">Newest release</option>
+            </select>
+          </label>
+          <label class="toggle-wrap" id="ref-flag-wrap" hidden>
+            <input type="checkbox" id="toggle-ref-flag">
+            <span>NCBI reference</span>
+          </label>
+          <label class="toggle-wrap" id="type-flag-wrap" hidden>
+            <input type="checkbox" id="toggle-type-flag">
+            <span>Type material</span>
+          </label>
+          <label class="toggle-wrap" id="ann-flag-wrap" hidden>
+            <input type="checkbox" id="toggle-ann-flag">
+            <span>Annotated</span>
+          </label>
+          <label class="toggle-wrap" id="hide-mag-wrap" hidden>
+            <input type="checkbox" id="toggle-hide-mag">
+            <span>Hide MAGs</span>
+          </label>
+        </div>
+      </div>
+
+      <section id="panel-ref">
+        <div class="panel-head panel-head-split">
+          <div>
+            <h2>Validated reference core</h2>
+            <p class="panel-desc" id="ref-summary">Representative gold-standard fungal species spanning major phyla.</p>
+          </div>
+          <button type="button" class="btn btn--secondary btn--sm" id="jump-species-btn">Browse all species reps</button>
+        </div>
+        <p class="active-param-banner" style="margin-top:0;margin-bottom:12px;background:var(--color-paper-2);border-color:var(--color-rule-2);color:var(--color-ink-2);">
+          <strong>Interpreting <code>fungi_odb12</code> (n=1,122) scores:</strong> Generic fungal tiers reflect <em>lineage biology</em> as well as assembly quality. Chromosome/complete references in yeasts (<em>S. cerevisiae</em> 75.3%, <em>C. albicans</em> 80.8%, <em>S. pombe</em> 84.9%) and basal parasites (<em>E. cuniculi</em> 12.7%, <em>R. allomycis</em> 59.3%) score &lt;90% due to gene loss or divergence from filamentous Dikarya markers, while high duplication in <em>R. delemar</em> (D:21.5%) and <em>A. macrogynus</em> (D:47.2%) reflects true whole-genome duplication/polyploidy. Clade-specific Stage 2 <code>odb12</code> sets (e.g., <code>microsporidia_odb12</code>) resolve lineage completeness.
+        </p>
+        <div class="table-wrap">
+          <table class="data-table" id="ref-table">
+            <thead>
+              <tr>
+                <th scope="col">Species &amp; isolate</th>
+                <th scope="col">Phylum / Order</th>
+                <th scope="col">Assembly</th>
+                <th scope="col" class="num">Size / N50</th>
+                <th scope="col">QC / BUSCO</th>
+                <th scope="col">Identifiers</th>
+                <th scope="col">Curation</th>
+                <th scope="col">Tier 2 bridges</th>
+              </tr>
+            </thead>
+            <tbody id="ref-tbody"></tbody>
+          </table>
+        </div>
+        <p class="empty-state" id="ref-empty" hidden>No reference genomes match the current search and filters.</p>
+      </section>
+
+      <section id="panel-catalog" hidden>
+        <div class="panel-head panel-head-split">
+          <div>
+            <h2 id="catalog-heading">Species representatives</h2>
+            <p class="panel-desc" id="catalog-summary">—</p>
+          </div>
+          <div class="panel-actions">
+            <label class="select-wrap" for="page-size-select">
+              <span>Per page</span>
+              <select id="page-size-select" class="filter-select">
+                <option value="50">50</option>
+                <option value="100">100</option>
+                <option value="250">250</option>
+              </select>
+            </label>
+            <button type="button" class="btn btn--secondary btn--sm" id="export-tsv-btn">Download filtered TSV</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="catalog-table">
+            <thead>
+              <tr>
+                <th scope="col">Species &amp; isolate</th>
+                <th scope="col">Phylum / Order</th>
+                <th scope="col">Accession</th>
+                <th scope="col" class="num">Size / N50 / GC%</th>
+                <th scope="col">Level &amp; flags</th>
+                <th scope="col">QC / Gene models</th>
+                <th scope="col">Released</th>
+              </tr>
+            </thead>
+            <tbody id="catalog-tbody"></tbody>
+          </table>
+        </div>
+        <div class="pagination-bar" id="catalog-pagination" hidden>
+          <span id="pagination-info"></span>
+          <div class="pagination-btns">
+            <button type="button" class="btn btn--secondary btn--sm" id="page-prev">Previous</button>
+            <button type="button" class="btn btn--secondary btn--sm" id="page-next">Next</button>
+          </div>
+        </div>
+        <p class="empty-state" id="catalog-empty" hidden>No assemblies match the current search and filters.</p>
+      </section>
+    </div>
+
+    <!-- ===================================================================
+         VIEW 3: LITERATURE (FungiGenomeIndex)
+         =================================================================== -->
+    <div id="view-lit" class="container workspace-wrap" role="tabpanel" aria-labelledby="nav-lit" hidden>
+      <div class="workspace-head">
+        <div>
+          <h1 class="workspace-title">Living literature index</h1>
+          <p class="workspace-sub" id="lit-summary">Peer-reviewed landmark fungal genome and pangenome publications linked to verified assembly accessions, updates, and errata notes. (No preprint radar in v0.1.)</p>
+        </div>
+      </div>
+      <div class="card-list" id="lit-list"></div>
+      <p class="empty-state" id="lit-empty" hidden>No indexed literature entries match the current filters.</p>
+    </div>
+
+    <!-- ===================================================================
+         VIEW 4: CLADE TREE
+         =================================================================== -->
+    <div id="view-tree" class="container workspace-wrap" role="tabpanel" aria-labelledby="nav-tree" hidden>
+      <div class="workspace-head">
+        <div>
+          <h1 class="workspace-title">Fungi clade tree</h1>
+          <p class="workspace-sub">Aligned with OpenLifeAtlas eukaryotic consensus (Amorphea → Obazoa → Opisthokonta → Holomycota → Fungi). Click any phylum, class, or order to jump straight into filtered assemblies.</p>
+        </div>
+        <div class="tree-actions">
+          <button type="button" class="btn btn--secondary btn--sm" id="tree-expand-all">Expand all</button>
+          <button type="button" class="btn btn--secondary btn--sm" id="tree-collapse-phyla">Phyla only</button>
+        </div>
+      </div>
+      <div class="tree-surface" id="clade-tree" role="tree" aria-label="Fungi taxonomy tree"></div>
+      <div class="tree-basis" id="tree-basis"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span><strong>OpenFungi</strong></span>
+        <span>Manifest <code id="footer-schema">v1.0.0</code></span>
+        <span>Release <code id="footer-version">2026.12</code></span>
+        <span>Updated <code id="footer-updated">—</code></span>
+        <span id="footer-licenses">Data CC-BY-4.0 / Code MIT</span>
+      </div>
+      <div class="footer-links">
+        <a href="./manifest.json" target="_blank" rel="noopener">Manifest JSON</a>
+        <a href="./data/portal_index.json" target="_blank" rel="noopener">Portal Index JSON</a>
+        <a href="./data/openfungi_catalog.tsv.gz" download="openfungi_catalog.tsv.gz">Full Catalog TSV (.gz)</a>
+        <a href="https://github.com/OpenLifeAtlas" target="_blank" rel="noopener noreferrer">OpenLifeAtlas</a>
+        <a href="https://openlifeatlas.github.io/openoomycetes/" target="_blank" rel="noopener noreferrer">OpenOomycetes</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="detail-drawer" id="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-header">
+      <div>
+        <p class="drawer-kicker" id="drawer-kicker"></p>
+        <h2 class="drawer-title" id="drawer-title"></h2>
+      </div>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close detail panel">Close</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

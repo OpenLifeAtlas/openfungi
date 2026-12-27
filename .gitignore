@@ -1,0 +1,17 @@
+# Large genome downloads, BUSCO/compleasm caches, raw NCBI dumps, and temporary QC artifacts
+qc/assemblies/
+qc/mb_downloads/
+qc/compleasm/
+qc/compleasm_stage2/
+qc/bench_*/
+qc/bench_*
+qc/tmp/
+qc/*.log
+qc/downloads_failed.tsv
+mb_downloads/
+data/raw/
+
+# OS / Python
+.DS_Store
+__pycache__/
+*.pyc
